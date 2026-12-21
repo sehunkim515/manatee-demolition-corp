@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="EnemyType" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/pirate_tricorne.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_PIRATE_TRICORNE"
+region = 2
+behavior = 0
+hp = 12.0
+speed = 2.1
+contact_damage = 16
+radius = 0.63
+model_scale = 1.65
+swim_height = 0.0
+knockback_resist = 0.45
+vertex_colors = true
+bob = 0.05
+comic_launch = true
+pearls = 2
+pearl_value = 1
+pop_size = 1.15
+group_min = 1
+group_max = 2

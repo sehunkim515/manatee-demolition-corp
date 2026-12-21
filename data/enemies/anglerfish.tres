@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="EnemyType" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/anglerfish.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_ANGLERFISH"
+behavior = 5
+music = "ocean_boss_04"
+mid_boss = true
+drops_chest = true
+hp = 140.0
+speed = 2.0
+contact_damage = 22
+radius = 1.4
+swim_height = 0.5
+knockback_resist = 0.97
+model_scale = 1.0
+bob = 0.06
+pearls = 8
+pearl_value = 1
+pop_size = 2.6
+charge_range = 5.5
+windup_time = 0.8
+dash_speed = 16.0
+dash_time = 0.3
+rest_time = 1.4
+ram_every = 1.5
+bite_radius = 2.6

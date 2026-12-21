@@ -1,0 +1,39 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/space_boss_mothership.glb" id="2"]
+
+[ext_resource type="Script" path="res://scripts/enemies/temp_boss.gd" id="tb"]
+[ext_resource type="Resource" path="res://data/enemies/space_ufo_scout.tres" id="sm"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_SPACE_BOSS_MOTHERSHIP"
+region = 3
+behavior = 6
+boss_script = ExtResource("tb")
+music = "space_boss_01"
+hp = 680.0
+speed = 2.45
+contact_damage = 34
+radius = 1.5
+swim_height = 0.35
+knockback_resist = 1.0
+bob = 0.09
+pearls = 20
+pearl_value = 5
+pop_size = 3.6
+charge_range = 10.5
+windup_time = 1.1
+dash_speed = 9.5
+dash_time = 0.95
+rest_time = 1.25
+ram_every = 5.0
+bite_radius = 3.6
+boss_patterns = PackedStringArray("ram", "meteor", "summon", "strike", "shockwave")
+pattern_damage = 20
+close_slam = true
+summon_type = ExtResource("sm")
+summon_count = 6
+summon_ring = 7.0

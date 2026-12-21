@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "back_air_tank"
+display_name = "COSTUME_BACK_AIR_TANK"
+icon = "back_air_tank"
+slot = 1
+model = "res://assets/models/player/costumes/back_air_tank.glb"
+source = 0
+price = 280

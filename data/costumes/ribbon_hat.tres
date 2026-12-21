@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ribbon_hat"
+display_name = "COSTUME_RIBBON_HAT"
+icon = "ribbon_hat"
+slot = 0
+model = "res://assets/models/player/costumes/ribbon_hat.glb"
+offset = Vector3(0, -0.089, 0)
+source = 0
+price = 140

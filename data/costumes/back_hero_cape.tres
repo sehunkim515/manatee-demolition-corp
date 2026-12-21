@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "back_hero_cape"
+display_name = "COSTUME_BACK_HERO_CAPE"
+icon = "back_hero_cape"
+slot = 1
+model = "res://assets/models/player/costumes/back_hero_cape.glb"
+sway = true
+source = 0
+price = 550
+stat = &"speed"
+stat_value = 0.05

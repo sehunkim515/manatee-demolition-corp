@@ -1,0 +1,756 @@
+keys,ko,en
+SETTINGS,설정,Settings
+LANGUAGE,언어,Language
+SETTINGS_LANG_TITLE_ONLY,언어는 타이틀 화면의 설정에서 바꿀 수 있어요,Change the language from the title screen settings
+MUSIC,배경음,Music
+SFX,효과음,Sound
+QUALITY,그래픽 품질,Graphics
+QUALITY_LOW,낮음,Low
+QUALITY_MEDIUM,보통,Medium
+QUALITY_HIGH,높음,High
+WINDOW,화면,Window
+FULLSCREEN,전체 화면,Fullscreen
+CLOSE,닫기,Close
+KEY_SETTINGS,키 설정,Key settings
+KEY_DEFAULTS,기본값 복원,Restore defaults
+KEY_PRESS,키를 누르세요,Press a key
+KEY_MOVE_UP,위로,Move up
+KEY_MOVE_DOWN,아래로,Move down
+KEY_MOVE_LEFT,왼쪽으로,Move left
+KEY_MOVE_RIGHT,오른쪽으로,Move right
+KEY_INVENTORY,인벤토리,Inventory
+KEY_PAUSE,일시정지,Pause
+KEY_DASH,대시 (+ 마우스 우클릭),Dash (+ right mouse button)
+KEY_SMACK,몸통 공격 (+ 마우스 좌클릭),Smack (+ left mouse button)
+KEY_MOUSE_RIGHT,우클릭,RMB
+KEY_REROLL,다시 뽑기,Reroll
+KEY_PICK_1,1번 고르기,Pick 1
+KEY_PICK_2,2번 고르기,Pick 2
+KEY_PICK_3,3번 고르기,Pick 3
+KEY_PICK_4,4번 고르기,Pick 4
+KEY_PICK_5,5번 고르기,Pick 5
+KEY_PICK_6,6번 고르기,Pick 6
+KEY_PICK_7,7번 고르기,Pick 7
+KEY_PICK_8,8번 고르기,Pick 8
+KEY_PICK_9,9번 고르기,Pick 9
+PAUSE_TITLE,일시정지,Paused
+PAUSE_RESUME,계속하기,Resume
+PAUSE_RESTART,다시 시작,Restart
+PAUSE_SKIP_TUTORIAL,건너뛰기,Skip
+PAUSE_WORKSHOP,포기하고 작업실로,Return to Workshop
+PAUSE_TITLE_SCREEN,타이틀로,Title
+PAUSE_LEAVE_CONFIRM,포기하고 나가면 해초를 얻을 수 없습니다,If you give up and leave you get no seaweed
+PAUSE_LEAVE_YES,나가기,Leave
+PAUSE_LEAVE_NO,돌아가기,Go back
+ITEM_PISTOLS,고물 권총,Junk Pistol
+ITEM_PISTOLS_DESC,좌우 번갈아 탕·탕,"Left, right, bang, bang"
+ITEM_RUBBER_DUCK,고무오리,Rubber Duck
+ITEM_RUBBER_DUCK_DESC,던지면 적이 오리만 쫓아간다. 다 맞으면 삑! 터진다,"Enemies chase only the duck. Beaten up, it pops with a squeak!"
+ITEM_SODA_CAN,탄산 캔,Soda Can
+ITEM_SODA_CAN_DESC,적에게 던지면 떨어지며 거품 폭발,"Thrown at enemies, it lands in a foamy blast"
+ITEM_HORSESHOE_MAGNET,말굽자석,Horseshoe Magnet
+ITEM_HORSESHOE_MAGNET_DESC,"진주를 멀리서 끌어오고, 고철 조각을 몸 둘레에 돌린다",Pulls pearls from afar and spins scrap around you
+ITEM_SEAWEED_BUNDLE,해초 묶음,Seaweed Bundle
+ITEM_SEAWEED_BUNDLE_DESC,헤엄이 빨라지고 주기적으로 체력을 조금 회복한다,Swim faster and heal a little now and then
+ITEM_PRETTY_SHELL,예쁜 조개껍질,Pretty Shell
+ITEM_PRETTY_SHELL_DESC,"최대 체력과 무적 시간이 늘고, 맞으면 진주 파동으로 밀쳐낸다","More max HP and invincibility; when hit, a pearl wave pushes enemies away"
+ITEM_PLUNGER,뚫어뻥,Plunger
+ITEM_PLUNGER_DESC,가까운 적을 쿡! 뽁 붙었다가 뽑으며 날려 버린다,"Pokes a nearby enemy, sticks with a pop, then flings it away"
+ITEM_BOWLING_BALL,볼링공,Bowling Ball
+ITEM_BOWLING_BALL_DESC,적에게 굴리면 줄줄이 뚫고 지나가며 옆으로 쳐낸다,"Rolls through a line of enemies, knocking them aside"
+ITEM_BOMB_DUCK,폭탄 두른 오리,Bomb Duck
+ITEM_BOMB_DUCK_DESC,멀리서 적을 끌어모은 뒤 거품과 함께 강하게 터진다,"Lures fish from far, then blows up hard in foam"
+ITEM_LOUD_DUCK,확성 오리,Loud Duck
+ITEM_LOUD_DUCK_DESC,훨씬 먼 적까지 끌어온다,Lures enemies from much farther away
+ITEM_PEARL_NET,진주 그물,Pearl Net
+ITEM_PEARL_NET_DESC,몇 초마다 넓게 진주를 쓸어온다,Sweeps in pearls from far every few seconds
+ITEM_STICKY_BOMB,딱 붙는 폭탄,Sticky Bomb
+ITEM_STICKY_BOMB_DESC,짧게 찔러 캔을 붙이면 떨다가 강하게 터진다,"A short jab sticks a can on; it shakes, then bursts hard"
+ITEM_DUCK_HAT,오리 모자,Duck Hat
+ITEM_DUCK_HAT_DESC,짧게 찔러 오리 모자를 씌우면 미끼가 됐다가 넓게 삑! 터진다,"A short jab hats a fish with a duck: bait first, then a wide squeaky pop"
+ITEM_FISHING_PLUNGER,낚시 뚫어뻥,Fishing Plunger
+ITEM_FISHING_PLUNGER_DESC,빠르게 쏴서 적 무리와 진주를 끌고 와 쿵,"Quick shots that reel a pack and pearls in, then thump them"
+ITEM_FLAIL_BALL,줄 달린 볼링공,Flail Ball
+ITEM_FLAIL_BALL_DESC,밧줄에 매단 볼링공을 쉬지 않고 휘두른다,Swings a roped bowling ball around you nonstop
+ITEM_FOAM_BALL,거품 볼링공,Foam Ball
+ITEM_FOAM_BALL_DESC,멀리 굴러가며 지나간 자리마다 넓게 거품 폭발,"Rolls far, foam bursting wide along its path"
+ITEM_WHIRL_BALL,쌍뚫어뻥 공,Whirl Ball
+ITEM_WHIRL_BALL_DESC,양옆에 뚫어뻥을 달고 빙글빙글 돌며 멀리 굴러간다,Spins with a plunger on each side and rolls far
+ITEM_STRIKE_PINS,스트라이크 캔,Strike Cans
+ITEM_STRIKE_PINS_DESC,캔을 핀처럼 세우고 볼링공을 멀리 굴려 넓게 연쇄 폭발,Sets cans up like pins and rolls a ball far: a wide chain blast
+MAT_TAPE,청테이프,Duct Tape
+MAT_ROPE,밧줄,Rope
+RECIPE_BOMB_DUCK_DESC,캔을 테이프로 감은 오리. 멀리서 끌어모은 뒤 느리지만 강하게 쾅,"A duck taped to a can. Lures from far, then a slow but strong foam blast"
+RECIPE_LOUD_DUCK_DESC,풍선과 밧줄을 단 오리. 훨씬 먼 적까지 끌어오고 넓게 삑! 터진다,"A duck on a rope and balloon. Lures from much farther, then a wide squeaky pop"
+RECIPE_STICKY_BOMB_DESC,뚫어뻥에 캔. 짧게 찔러 붙인 캔이 떨다가 강하게 거품 폭발,"Plunger + can. A short jab sticks the can on, then a strong foam burst"
+RECIPE_DUCK_HAT_DESC,뚫어뻥에 오리. 짧게 찌른 적이 오리 모자를 쓰고 미끼가 됐다가 넓게 삑! 터진다,"Plunger + duck. A short jab gives a duck hat: bait, then a wide pop!"
+RECIPE_FOAM_BALL_DESC,캔 사이에 볼링공. 멀리 굴러간 자리마다 넓게 거품 폭발,"Ball between cans. Rolls far, foam bursting wide wherever it goes"
+RECIPE_FISHING_PLUNGER_DESC,"뚫어뻥에 밧줄, 고무줄. 빠르게 적 무리와 진주를 끌고 와 쿵","Plunger, rope and rubber band. Quickly reels a pack in and thumps it"
+RECIPE_FLAIL_BALL_DESC,볼링공에 밧줄. 몸 둘레로 쉬지 않고 휘두른다,Ball + rope. Swings around you nonstop
+RECIPE_WHIRL_BALL_DESC,뚫어뻥+볼링공+뚫어뻥! 빙글빙글 돌며 멀리 굴러간다,Plunger + ball + plunger! Spins and rolls far
+RECIPE_STRIKE_PINS_DESC,캔+캔+볼링공! 핀처럼 선 캔을 치며 넓게 연쇄 거품 폭발,Can + can + ball! Strikes the cans like pins: a wide chain of foam
+STAT_FIRE_RATE,연사,Fire rate
+STAT_DAMAGE,피해,Damage
+STAT_HP,체력,HP
+STAT_COOLDOWN,쿨타임,Cooldown
+STAT_POP_DAMAGE,터짐 피해,Pop damage
+STAT_POP_RADIUS,터짐 범위,Pop radius
+STAT_COUNT,개수,Count
+STAT_RADIUS,범위,Radius
+STAT_PULL,끌어오기,Pull
+STAT_SCRAP,고철,Scrap
+STAT_SCRAP_DAMAGE,고철 피해,Scrap damage
+STAT_SPEED,속도,Speed
+STAT_HEAL,회복,Heal
+STAT_EVERY,주기,Every
+STAT_MAX_HP,최대 체력,Max HP
+STAT_INVULN,무적,Invuln.
+STAT_WAVE_RADIUS,파동 범위,Wave radius
+STAT_REACH,사거리,Reach
+STAT_FLING,날리기,Fling
+FMT_SEC1,%.1f초,%.1fs
+FMT_SEC0,%.0f초,%.0fs
+FMT_PLUS_SEC2,+%.2f초,+%.2fs
+FMT_PCS,%d개,%d
+ELEM_FIRE,불,Fire
+ELEM_FIRE_DESC,맞은 적이 불타고 쓰러지면 옆 적에게 불이 옮겨 붙는다,"Hit enemies burn, and the fire jumps to a neighbour when they go down"
+ELEM_ELECTRIC,전기,Electric
+ELEM_ELECTRIC_DESC,피해가 조금 줄지만 맞을 때마다 가끔 주변 적에게 찌릿 퍼진다,"A little less damage, but hits often zap nearby enemies"
+ELEM_ICE,얼음,Ice
+ELEM_ICE_DESC,몇 초마다 맞은 적을 잠깐 얼린다 (큰 적은 느려진다),"Every few seconds, freezes the enemy hit (big ones slow down)"
+CRAFT_NO_CHEST_LEFT,이번 상자 조합 기회를 다 썼어요,No crafts left for this chest
+CRAFT_READ_ONLY,보기만 해요 — 조합은 보물상자에서,Read only — craft at treasure chests
+CRAFT_READ_ONLY_BADGE,열람 전용,Read Only
+CRAFT_READ_TITLE,모양 보기,Shapes
+CRAFT_NO_MATCH,맞는 조합이 없어요,No recipe matches
+CRAFT_LOCKED,아직 발견하지 못한 장비예요 — 스토리에서 찾아요,Not found yet — find it in the story
+CRAFT_NOT_HERE,이 판에서는 만들 수 없는 조합이에요,This one can't be made in this stage
+CRAFT_FOUND,새 장비 발견!,New gear found!
+CRAFT_HINT,이걸로 뭔가 만들 수 있을 것 같다,Looks like I could make something with these
+CRAFT_UNKNOWN_DESC,이 판 어딘가에서 찾을 수 있는 장비,Gear waiting to be found in this stage
+BP_FOUND_IN,%s에서 발견,Found in %s
+BP_FOUND_COUNT,발견한 설계도 %d / %d,Blueprints found %d / %d
+CRAFT_MAX_LEVEL,이미 최고 레벨이에요,Already at max level
+CRAFT_SLOTS_FULL,무기 칸이 꽉 찼어요 (최대 %d개),Weapon slots are full (max %d)
+CRAFT_PICK_DROP,무기 칸이 꽉 찼어요 — 내려놓을 장비를 고르세요,Slots are full: pick gear to put down
+CRAFT_DROP_TITLE,내려놓을 장비 (바닥에 고물로 남아요),Gear to put down (left on the floor as junk)
+CRAFT_SWAP,%s 내려놓고 → %s,Put down %s → %s
+ENEMY_ELITE,엘리트 %s,Elite %s
+ENEMY_CLOWNFISH,흰동가리,Clownfish
+ENEMY_BLUE_MARLIN,청새치,Blue Marlin
+ENEMY_CRAB,게,Crab
+ENEMY_ANGLERFISH,초롱아귀,Anglerfish
+ENEMY_EEL,곰치,Moray Eel
+ENEMY_FISH_BLUE,파란 물고기,Blue Fish
+ENEMY_FISH_BROWN,갈색 물고기,Brown Fish
+ENEMY_GIANT_OCTOPUS,대왕문어,Giant Octopus
+ENEMY_JELLYFISH,해파리,Jellyfish
+ENEMY_MANTA_RAY,쥐가오리,Manta Ray
+ENEMY_PUFFERFISH,복어,Pufferfish
+ENEMY_MACKEREL,고등어,Mackerel
+ENEMY_SHARK,상어,Shark
+ENEMY_WHALE,고래,Whale
+ENEMY_TROP_CLOWNFISH,열대 흰동가리,Tropical Clownfish
+ENEMY_TROP_PUFFERFISH,산호 복어,Coral Pufferfish
+ENEMY_TROP_CRAB,코코넛 게,Coconut Crab
+ENEMY_PIRATE_DECKHAND,튜브 선원 해적,Tube Pirate
+ENEMY_PIRATE_DASHER,오리튜브 돌격 해적,Duck-Tube Raider
+ENEMY_PIRATE_TRICORNE,삼각모 방패 해적,Tricorne Bruiser
+ENEMY_SHIP_SMALL,작은 돗단배,Sloop Ship
+ENEMY_SHIP_PIRATE_MEDIUM,해적 함선,Pirate Brigantine
+ENEMY_SHIP_PIRATE_LARGE,대형 해적선,Pirate Galleon
+ENEMY_SHIP_GHOST,유령 해적선,Ghost Galleon
+ENEMY_SPACE_UFO_SCOUT,정찰 UFO,Scout UFO
+ENEMY_SPACE_ROCKET_DASH,로켓 돌격정,Rocket Raider
+ENEMY_SPACE_ASTEROID_GOOF,뿔달린 소행성,Horned Asteroid
+ENEMY_SPACE_MIDBOSS_CRUISER,은하 순양함,Star Cruiser
+ENEMY_SPACE_CRUISER_CARRIER,모함 호위함,Carrier Cruiser
+ENEMY_SPACE_ALIEN_JELLY,외계 해파리,Alien Jelly
+ENEMY_SPACE_PROBE_DRONE,우주 탐사 드론,Probe Drone
+ENEMY_SPACE_CRYSTAL_CRAB,수정 게,Crystal Crab
+ENEMY_SPACE_MIDBOSS_DRILL,행성 드릴 순양함,Drill Cruiser
+ENEMY_SPACE_BOSS_MOTHERSHIP,진홍빛 모선 UFO,Crimson Mothership
+COSTUME_BACK_SEAWEED,등 이끼,Back Moss
+COSTUME_HEADBAND,빨간 머리띠,Red Headband
+COSTUME_LUCKY_DUCK,행운의 오리,Lucky Duck
+REGION_SEA,바다,Sea
+REGION_2,해적 소굴,Pirate Den
+REGION_3,우주,Space
+REGION_4,지역 4,Region 4
+REGION_5,지역 5,Region 5
+ACH_FIRST_CLEAR,첫 현장 완료,First Site Done
+ACH_SHARK_HUNTER,상어 퇴거 조치,Shark Eviction
+ACH_ALL_RECIPES,특허 40건,40 Patents
+ACH_ENDLESS_20,20분 연장 근무,20-Minute Overtime
+ACH_CODEX_FULL,현장 조사 보고서,Site Survey Report
+ACH_DIZZY,해먹 휴식 10회,Ten Hammock Breaks
+ACH_CAT_COMBAT,방해꾼 퇴치,Pest Control
+ACH_CAT_CRAFT,장비 개발,R&D
+ACH_CAT_ETC,사내 생활,Office Life
+ACH_KILLS_100,현장 정리 100,Site Cleanup 100
+ACH_KILLS_1000,현장 보안 요원,Site Security
+ACH_KILLS_10000,바다 경비 대장,Chief of Sea Security
+ACH_RUN_500,한 판 500 퇴치,500 in One Shift
+ACH_MIDBOSS_ALL,삼총사 격파,Three Down
+ACH_OCTOPUS_DOWN,문어 숙회,Octopus Platter
+ACH_WHALE_DOWN,고래 민원 해결,Whale Complaint Closed
+ACH_NO_HIT_3MIN,무사고 3분,3 Minutes Accident-Free
+ACH_BOSS_FAST,조기 퇴근,Leaving Early
+ACH_FIRST_CRAFT,첫 장비 발명,First Invention
+ACH_WEAPON_LV5,장비 최상급,Top-Grade Gear
+ACH_FULL_SLOTS,풀 장착,Fully Equipped
+ACH_ALL_ELEMENTS,원소 수집가,Element Collector
+ACH_CRAFTS_100,장비 100점 제작,100 Gadgets Built
+ACH_NO_CRAFT_CLEAR,권총 한 자루면 충분,One Pistol Is Enough
+ACH_REGION1_CLEAR,첫 지점 개척,First Branch Opened
+ACH_STARS_27,올해의 사원,Employee of the Year
+ACH_HARD_CLEAR,악천후 작업 수당,Bad-Weather Bonus
+ACH_DAILY_7,개근상,Perfect Attendance
+ACH_MISFIRE_100,불량 권총 100발,100 Duds
+ACH_DECOR_ALL,사무실 꾸미기,Office Makeover
+ACH_SEAWEED_1000,첫 월급,First Paycheck
+SHOP_PISTOLS,강화된 권총,Upgraded Pistol
+EMERGENCY_CRAFT,긴급 조합,Emergency Craft
+SHOP_CHEST,보물상자 재료 +1,Chest Materials +1
+SHOP_SLOT,무기 한 자리 더,Extra Weapon Slot
+SHOP_CHARM_SLOT,매너티 강화 칸 +1,Extra Boost Slot
+SHOP_OPEN,열림,Open
+SHOP_NEED_TIER2,2단계를 먼저 열기,Open tier 2 first
+NOT_ENOUGH_SEAWEED,해초 부족,Not enough seaweed
+SHOP_MAX,최고 단계,Max tier
+COSTUME_OWNED,보유 중,Owned
+COSTUME_NOT_FOR_SALE,구매 불가,Not for sale
+LVUP_MAT_BADGE,재료 +1,Material +1
+LVUP_MAT_DESC,조합 재료. 지금 %d개,Crafting material. You have %d
+LVUP_TITLE,레벨 업!,Level Up!
+LVUP_PICK,고르기,Pick
+LVUP_CONFIRM,선택,Select
+LVUP_UPGRADE_BADGE,무기 강화,Upgrade
+LVUP_UPGRADE_READY,강화 가능!,Ready!
+LVUP_UPGRADE_GO,강화하기,Upgrade!
+CRAFT_ALREADY_OWNED,이미 가진 무기예요 — 레벨업 카드로 강화,Already yours — upgrade it with level-up cards
+CRAFT_BOOK,조합 노트,Craft Notes
+CRAFT_CHEST,보물상자,Treasure Chest
+CRAFT_TUTORIAL_TITLE,조합하기,Craft
+CRAFT_SKIP,건너뛰고 보상,Skip for a reward
+CRAFT_SKIPPED,보상을 받았어요!,Reward received!
+CRAFT_BAG,가방,Bag
+CRAFT_MAKE,만들기,Craft
+CRAFT_NEW,새 조합!,New recipe!
+CRAFT_PICK,조합을 골라 보세요,Pick a recipe
+HUD_KILLS,처치 %d,Kills %d
+HUD_PEARLS,Lv %d   진주 %d / %d,Lv %d   Pearls %d / %d
+HUD_LEVEL_KILLS,Lv %d   ·   처치 %d,Lv %d   ·   Kills %d
+RESULT_SURVIVED,생존 성공!,Survived!
+RESULT_GAME_OVER,게임 오버,Game Over
+RESULT_LINE_TIME,버틴 시간 %d:%02d   처치 %d   진주 %d,Time %d:%02d   Kills %d   Pearls %d
+RESULT_LINE_POINTS,생존 +%d   보스(%d) +%d   진주 +%d,Survival +%d   Bosses (%d) +%d   Pearls +%d
+RESULT_LINE_LEFTOVER,남은 재료(%d개) +%d%s,Leftover materials (%d) +%d%s
+RESULT_CLEAR,   클리어 +%d,   Clear +%d
+RESULT_TOTAL,총점 %d점  →  되찾은 해초 +%d (보유 %d),Total %d  →  Seaweed +%d (have %d)
+RESULT_RANK,기록 %d위,Rank #%d
+RESULT_AGAIN,다시 하기,Play Again
+WORKSHOP,작업실,Workshop
+RESULT_WORKSHOP,작업실로,To Workshop
+ANNOUNCE_OCTOPUS_DOWN,대왕문어 격파!,Giant Octopus defeated!
+ANNOUNCE_CHEST,보물상자!,Treasure chest!
+ANNOUNCE_SMALL_CHEST,보물상자 출현!,A treasure chest appeared!
+ANNOUNCE_APPEARS,%s가 나타났다!,%s appears!
+DAILY_NOTE,%s   %d   %d일,%s   %d   day %d
+DAILY_NOTE_S,%s   %s   %d일,%s   %s   day %d
+TITLE_SAVES_FULL,세이브가 가득 찼어요,Save slots are full
+TITLE_SAVES_FULL_HINT,"이어하기에서 세이브를 하나 지우면
+새 게임을 시작할 수 있어요.","Delete a save in Continue
+to start a new game."
+CONTINUE,이어하기,Continue
+TITLE_SLOT_INFO,판 %d회  ·  해초 %d  ·  최고 %d:%02d  ·  %s,Runs %d  ·  Seaweed %d  ·  Best %d:%02d  ·  %s
+RENAME,이름 바꾸기,Rename
+DELETE,삭제,Delete
+SAVE,저장,Save
+CANCEL,취소,Cancel
+TITLE_DELETE_SAVE,세이브 삭제,Delete Save
+TITLE_DELETE_ASK,"정말 삭제할까요?
+삭제하면 되돌릴 수 없어요.","Really delete it?
+This can't be undone."
+TITLE_LOGO_TOP,단결투쟁,United Struggle
+TITLE_LOGO_BOTTOM,매너티 철거 주식회사,Manatee Demolition Corp.
+NEW_GAME,새 게임,New Game
+QUIT,종료,Quit
+CREDITS_TITLE,크레딧,Credits
+CREDITS_CLOSE,닫기,Close
+CREDITS_MADE_BY,만든 사람,Made by
+CREDITS_GAME,기획·개발,Design & Development
+CREDITS_MUSIC_SFX,음악·효과음,Music & Sound
+CREDITS_STORY_ART,스토리 그림,Story Pictures
+CREDITS_IN_HOUSE_ART,그림,Art
+CREDITS_LOGO,타이틀 로고,Title Logo
+CREDITS_CURSOR,마우스 커서,Mouse Cursor
+CREDITS_PORTRAITS,대화 초상화,Talk Portraits
+CREDITS_CLAM_MODEL,거대 조개·해적 망루·행성 3D 모델 (Rodin),"Giant clam, watchtower & planet 3D models (Rodin)"
+CREDITS_KOOKI,사내 생성 도구 kooki (AI),In-house tool kooki (AI)
+CREDITS_MAKER,Elephant Seal Studio,Elephant Seal Studio
+CREDITS_SPECIAL_THANKS,Special Thanks,Special Thanks
+CREDITS_MANATEES,Manatees,Manatees
+CREDITS_MODELS,3D 모델,3D Models
+CREDITS_FONT,글꼴,Font
+CREDITS_ENGINE,엔진,Engine
+RECORDS,기록,Records
+RECORDS_EMPTY,아직 기록이 없어요,No records yet
+BACK,돌아가기,Back
+REC_SURVIVED,생존,Survived
+REC_KILLS,처치,Kills
+REC_DATE,날짜,Date
+SAVE_DEFAULT_NAME,매너티 %d,Manatee %d
+COMIC_HINT,아무 키나 눌러서 계속,Press any key to continue
+CODEX_ENEMIES,적,Enemies
+CODEX_RECIPES,조합법,Recipes
+CODEX_ACHIEVEMENTS,도전과제,Achievements
+SLOT_HEAD,머리,Head
+SLOT_BACK,등,Back
+NAV_BLUEPRINT,설계도,Blueprints
+NAV_BLUEPRINT_TITLE,설계도 보드,Blueprint Board
+NAV_BP_LINE1,스토리 보물상자에서 모양대로 놓으면 새 장비를 발견한다,Lay a shape out at a story chest to find new gear
+NAV_BP_LINE2,발견한 조합법은 무한·커스텀에서도 쓴다,Found recipes work in endless and custom too
+NAV_TOOLBOX,공구함,Toolbox
+NAV_TB_LINE1,무기 한 자리 더 — 권총에 무기 하나를 더 들고 시작,Extra weapon slot — start with one more weapon
+NAV_TB_LINE2,강화된 권총 — 늘 강화된 채로 시작,Upgraded pistol — always start upgraded
+NAV_CODEX,도감,Codex
+NAV_CX_LINE1,조합법 모음,Recipe list
+NAV_CX_LINE2,지금까지 연 것,Unlocked so far
+NAV_CX_LINE3,런 기록,Run records
+NAV_CX_LINE4,적 도감,Enemy codex
+NAV_AQUARIUM,어항,Aquarium
+NAV_AQUARIUM_TITLE,도둑 어항,Thief Tank
+NAV_AQ_LINE1,만난 적을 모아 보는 곳 (도감의 적 탭),Enemies you've met (Codex: Enemies tab)
+NAV_WARDROBE,옷장,Wardrobe
+NAV_DOOR,출발,Go
+NAV_DOOR_BIG,출발 ▶,Go ▶
+PET_POKE_1,음냐...,Mmph...
+PET_POKE_2,5분만 더...,Five more minutes...
+PET_POKE_3,배 긁지 마...,Don't scratch my belly...
+PET_POKE_4,해초 꿈 꾸는 중...,Dreaming of seaweed...
+PET_POKE_5,우웅...,Mmmm...
+PET_DIZZY_1,으아아 어지러워...,"Waaah, so dizzy..."
+PET_DIZZY_2,쿨쿨... 눈 돌아간다...,Zzz... eyes spinning...
+PET_DIZZY_3,더 돌려도 비상식량 없다...,"Spin all you like, no more snacks..."
+PET_DIZZY_GIFT,어지러워서 비상 해초를 뱉었다! +%d,So dizzy it spat out emergency seaweed! +%d
+WS_EXIT,← 나가기,← Exit
+WS_TUTORIAL_REPLAY,튜토리얼 다시 하기,Replay the tutorial
+WS_STORY_REPLAY,지금까지 이야기,The story so far
+WS_SOON,준비 중,Coming soon
+WEAR,입기,Wear
+REC_TIME,시간,Time
+REC_SCORE,점수,Score
+MODE_STORY,스토리,Story
+MODE_ENDLESS,무한,Endless
+MODE_DAILY,일일 도전,Daily
+MODE_CUSTOM,커스텀,Custom
+MODE_CHALLENGE,도전,Challenge
+MODE_COMING_SOON,Coming soon!,Coming soon!
+MODE_CHALLENGE_UNLOCK,하드 3-3 클리어하면 열려요,Clear Hard 3-3 to open
+CUSTOM_WEAPONS,무기,Weapons
+CUSTOM_MATERIALS,재료,Materials
+CUSTOM_REGIONS,지역,Regions
+CUSTOM_GOD,무적,Invincible
+CUSTOM_ADD_ALL,전부 넣기,Select All
+CUSTOM_CLEAR_ALL,전부 빼기,Clear All
+CUSTOM_CAT_NORMAL,일반 몹,Normal Enemies
+CUSTOM_CAT_ELITE,엘리트,Elites
+CUSTOM_CAT_BOSS,보스 · 중간보스,Bosses & Mid-Bosses
+CUSTOM_NEED_ENEMY,최소한 1종류의 적을 선택하세요,Select at least 1 enemy
+PROP_MANATEE,매너티 (자는 중),Manatee (asleep)
+PROP_DOOR_A,문 — 출발,Door — Go
+PROP_SHELF_A,책이 가득한 선반,Shelf full of books
+PROP_SHELF_B,책장,Bookshelf
+PROP_DOOR_B,에어록 — 출발,Airlock — Go
+PROP_SHELF_C,난파선 책장,Shipwreck Bookshelf
+PROP_DOOR_C,문 (문만 있음) — 출발,Door (just a door) — Go
+INV_SCORE,점수,SCORE
+INV_KILLS,처치,KILLS
+INV_TIME,시간,TIME
+INV_NOTEBOOK,조합 노트 보기,Craft Notes
+INV_LV,레벨,LV
+INV_WEAPONS,무기,WEAPONS
+INV_CHARMS,매너티 강화,BOOSTS
+INV_BAG,가방,BAG
+SHOP_TOOLBOX,공구함,Toolbox
+SHOP_START_MAT,시작 재료 +1,Starting Material +1
+SHOP_REROLL,레벨업 다시 뽑기,Level-up Re-roll
+SHOP_PULL,진주 끌어오기,Pearl Pull
+SHOP_MAX_HP,최대 체력,Max HP
+SHOP_SPEED,이동 속도,Swim Speed
+SHOP_DASH,대시 쿨타임,Dash Cooldown
+SHOP_TOOLBOX_NEED,공구함 단계를 올리려면 강화를 더 구매하세요,Buy more upgrades to upgrade the toolbox
+SHOP_LOCKED,공구함 단계 부족,Upgrade the toolbox first
+LVUP_REROLL,다시 뽑기,Re-roll
+DECOR_SPOT_FLOOR,바닥 장식,Floor Decoration
+DECOR_SPOT_BG,작업실 배경,Workshop Backdrop
+DECOR_SPOT_AIR,매단 장식,Hanging Decoration
+WS_BG,배경,Backdrop
+BG_CORAL,맑은 산호초,Sunlit Coral Reef
+BG_KELP,거대 다시마 숲,Giant Kelp Forest
+BG_WRECK,난파선 만,Sunken Wreck Cove
+BG_NIGHT,깊은 밤바다,Midnight Abyss
+DECOR_PUT,놓기,Place
+DECOR_TAKE,빼기,Remove
+DECOR_CORAL_BRAIN,뇌산호,Brain Coral
+DECOR_AMPHORA,항아리,Amphora
+DECOR_TREASURE_CHEST,보물상자,Treasure Chest
+DECOR_FRAME,액자,Picture Frame
+DECOR_ANCHOR,닻,Anchor
+DECOR_SHIP_WHEEL,배 키,Ship's Wheel
+DECOR_STARFISH,불가사리,Starfish
+DECOR_FISH,말린 생선,Dried Fish
+DECOR_CLAM,조개,Clam
+COSTUME_APPLE_HAT,사과,Apple
+COSTUME_BACK_BAGUETTE,바게트,Baguette
+COSTUME_BACK_BARREL,등 통,Back Barrel
+COSTUME_BACK_PICKAXE,곡괭이,Pickaxe
+COSTUME_CUPCAKE,컵케이크,Cupcake
+COSTUME_DONUT_HAT,도넛,Donut
+COSTUME_ICE_CREAM_HAT,아이스크림,Ice Cream
+COSTUME_PINEAPPLE_HAT,파인애플,Pineapple
+REGION_PIRATE,해적 소굴,Pirate Den
+REGION_SPACE,우주,Space
+REGION_SEA_HARD,폭풍우 치는 바다,Stormy Sea
+REGION_PIRATE_HARD,해적왕의 은신처,Pirate King's Hideout
+REGION_SPACE_HARD,은하수 너머,Beyond the Milky Way
+ANNOUNCE_DEFEATED,%s 격파!,%s defeated!
+HARD_MODE_OPEN,하드모드 오픈!,Hard Mode Unlocked!
+STORY_TO_HARD,하드모드,Hard Mode
+STORY_TO_NORMAL,일반 모드,Normal Mode
+MAT_ALARM_CLOCK,자명종,Alarm Clock
+MAT_BALLOON,풍선,Balloon
+MAT_BANANA_PEEL,바나나 껍질,Banana Peel
+MAT_BATTERY,건전지,Battery
+MAT_DESK_FAN,선풍기,Desk Fan
+MAT_DICE,주사위,Dice
+MAT_FISHING_BOBBER,낚시찌,Fishing Bobber
+MAT_FRYING_PAN,프라이팬,Frying Pan
+MAT_KETCHUP_BOTTLE,케첩,Ketchup
+MAT_MAGNIFYING_GLASS,돋보기,Magnifying Glass
+MAT_MEGAPHONE,확성기,Megaphone
+MAT_PENCIL,연필,Pencil
+MAT_RUBBER_BAND,고무줄,Rubber Band
+MAT_SOAP_BAR,비누,Soap
+MAT_SPRING,스프링,Spring
+MAT_SWIM_FINS,오리발,Swim Fins
+MAT_SWIM_TUBE,튜브,Swim Ring
+MAT_TOASTER,토스터,Toaster
+MAT_TOILET_PAPER,휴지,Toilet Paper
+MAT_TOOTHPASTE,치약,Toothpaste
+MAT_UMBRELLA,우산,Umbrella
+MAT_WHEEL,바퀴,Wheel
+MAT_MESSAGE_BOTTLE,편지병,Message Bottle
+MAT_MINI_CANNON,소형 대포,Mini Cannon
+MAT_MINI_LIGHTHOUSE,작은 등대,Mini Lighthouse
+MAT_PIRATE_BOMB,해적 폭탄,Pirate Bomb
+MAT_PIRATE_COMPASS,나침반,Compass
+MAT_PIRATE_HOOK,해적 갈고리,Pirate Hook
+MAT_SPYGLASS,망원경,Spyglass
+MAT_BLACKHOLE_ORB,블랙홀 구슬,Black Hole Orb
+MAT_JETPACK_THRUSTER,제트팩,Jetpack
+MAT_LASER_POINTER,레이저 포인터,Laser Pointer
+MAT_PLASMA_GLOBE,플라즈마 구,Plasma Globe
+MAT_SPACE_HELMET,우주 헬멧,Space Helmet
+ITEM_BOWLING_SLINGSHOT,볼링공 새총,Bowling Slingshot
+ITEM_BOWLING_SLINGSHOT_DESC,"새총으로 볼링공을 날려 쿵, 떨어진 뒤에도 데굴데굴 굴러가며 친다","Slings a bowling ball that thuds down, then keeps rolling through fish"
+ITEM_TESLA_ORBIT,테슬라 건전지,Tesla Batteries
+ITEM_TESLA_ORBIT_DESC,건전지 사이 전기 울타리가 몸 가까이 돌며 지나는 적을 쉴 새 없이 찌릿,"Batteries circle close, wired into an electric fence that zaps whatever crosses it nonstop"
+ITEM_BATTERY_RAILGUN,건전지 레일건,Battery Railgun
+ITEM_BATTERY_RAILGUN_DESC,일직선으로 멀리 꿰뚫는 좁은 광선,A narrow beam that pierces far in a straight line
+ITEM_PENCIL_GATLING,연필 개틀링,Pencil Gatling
+ITEM_PENCIL_GATLING_DESC,연필을 멀리까지 빠르게 연사,Rapid-fires pencils far ahead
+ITEM_PENCIL_HEDGEHOG,연필 고슴도치,Pencil Hedgehog
+ITEM_PENCIL_HEDGEHOG_DESC,"천천히 다시 깔리는 연필 함정, 밟으면 사방으로 튄다","A pencil trap, slow to reset: step on it and pencils fly every way"
+ITEM_SHOCK_SODA,찌릿 탄산,Shock Soda
+ITEM_SHOCK_SODA_DESC,"느리게 던지는 캔, 터지면 주변 적에게 전기가 튄다",A slow can lob that bursts and zaps the fish around it
+ITEM_QUACK_CANNON,꽥 대포,Quack Cannon
+ITEM_QUACK_CANNON_DESC,오리를 쏘면 통통 튀며 넓게 꽥꽥 터진다,"Fires a rubber duck that bounces along, quacking out wide bursts"
+ITEM_SQUEAKY_MINEFIELD,삑삑 지뢰밭,Squeaky Minefield
+ITEM_SQUEAKY_MINEFIELD_DESC,"오리 지뢰를 깔아 두고, 밟으면 넓게 삑 폭발",Lays duck mines; step on them for a wide squeaky pop
+ITEM_SOAP_SKATEBOARD,비누 보드,Soap Skateboard
+ITEM_SOAP_SKATEBOARD_DESC,"넓게 튕겨 다니며 바닥을 미끌하게, 다시 나오는 건 천천히","Bounces around wide, leaving a slippery trail; slow to come back"
+ITEM_TOAST_HOMING,유도 토스트,Homing Toast
+ITEM_TOAST_HOMING_DESC,토스트가 멀리 있는 적까지 쫓아가 터진다,Toast chases fish from far away and pops
+ITEM_PLUNGER_GRAPPLE,뚫어뻥 갈고리,Plunger Grapple
+ITEM_PLUNGER_GRAPPLE_DESC,뚫어뻥으로 한 마리를 뽑아 적 무리에 강하게 내던진다,Plucks a single fish with a plunger and hurls it hard into the pack
+ITEM_SONIC_MEGAPHONE,소닉 확성기,Sonic Megaphone
+ITEM_SONIC_MEGAPHONE_DESC,"앞쪽으로 약한 소리 파동, 적을 밀쳐낸다",A weak sound wave in front that pushes fish back
+ITEM_UMBRELLA_SHIELD,우산 방패,Umbrella Shield
+ITEM_UMBRELLA_SHIELD_DESC,앞을 막고 부딪힌 적을 재빠르게 튕긴다,Blocks the way and quickly bounces fish off
+ITEM_BANANA_BOOMERANG,바나나 부메랑,Banana Boomerang
+ITEM_BANANA_BOOMERANG_DESC,가볍게 날아갔다 돌아온다,A light banana that flies out and comes back
+ITEM_TOILET_PAPER_TORNADO,휴지 회오리,Toilet Paper Tornado
+ITEM_TOILET_PAPER_TORNADO_DESC,"떠다니는 휴지 회오리, 약하지만 쉴 새 없이 휘말린다","A drifting paper whirl: weak, but it drags fish in nonstop"
+ITEM_SPICY_KETCHUP,매운 케첩,Spicy Ketchup
+ITEM_SPICY_KETCHUP_DESC,코앞에 불꽃을 쉴 새 없이 뿜는다,"Breathes fire close in front, nonstop"
+ITEM_TIME_BOMB_CLOCK,시한폭탄 시계,Time Bomb Clock
+ITEM_TIME_BOMB_CLOCK_DESC,놓고 잠시 뒤 넓게 쾅! 느리지만 강력하다,"Set it down: a moment later, a slow but powerful wide blast"
+ITEM_MINTY_WHIP,민트 채찍,Minty Whip
+ITEM_MINTY_WHIP_DESC,좁게 휘감는 차가운 민트 채찍,"A narrow, icy mint lash"
+ITEM_FRYING_PAN_SLAM,프라이팬 내려치기,Frying Pan Slam
+ITEM_FRYING_PAN_SLAM_DESC,땡! 내려치면 넓게 충격파,Clang! A slam with a wide shockwave
+ITEM_LUCKY_DICE,행운 주사위,Lucky Dice
+ITEM_LUCKY_DICE_DESC,"주사위를 굴려 나온 눈만큼 펑, 대박이 나오면 쾅","Rolls dice at the fish: the face that comes up sets the blast, and a jackpot goes boom"
+ITEM_TUBE_PINBALL,튜브 핀볼,Tube Pinball
+ITEM_TUBE_PINBALL_DESC,"바닥에 튜브 범퍼를 놓아, 닿은 적을 핀볼처럼 빠르게 튕겨 다른 적에게 쾅","Drops tube bumpers that quickly bounce fish into other fish, pinball style"
+ITEM_AUTO_ANGLER,자동 낚싯대,Auto Angler
+ITEM_AUTO_ANGLER_DESC,흩어진 진주를 낚아 오고 가끔 재료까지 건지는 강한 낚싯대,"Casts for stray pearls and fish with a strong yank, now and then hooking a material too"
+ITEM_SUPER_FLIPPER_KICK,오리발 킥,Super Flipper Kick
+ITEM_SUPER_FLIPPER_KICK_DESC,앞으로 차서 물결을 보낸다,Kicks a wave forward
+ITEM_LIGHTHOUSE_TURRET,등대 포탑,Lighthouse Turret
+ITEM_LIGHTHOUSE_TURRET_DESC,"놓으면 쌍 빛줄기가 빙글빙글, 약하지만 넓게 훑는다","Set it down: twin beams spin round, weak but sweeping wide"
+ITEM_BOTTLE_BOMBER,편지병 폭격,Bottle Bomber
+ITEM_BOTTLE_BOMBER_DESC,"가장 몰린 곳에 그림자가 지고, 풍선이 멀리서 병을 떨어뜨려 강하게 쾅","A shadow marks the thickest pack, then a balloon drops a bottle from far above: a strong crash"
+ITEM_MANATEE_BROADSIDE,매너티 일제 사격,Manatee Broadside
+ITEM_MANATEE_BROADSIDE_DESC,"양옆으로 포탄 일제 사격, 한 줄씩 좁게 뚫는다","Cannonballs out of both sides at once, each punching a narrow line"
+ITEM_COMPASS_HOOK,나침반 갈고리,Compass Hook
+ITEM_COMPASS_HOOK_DESC,가장 튼튼한 적 쪽으로 짧게 할퀸다,A short claw at the toughest fish
+ITEM_GOLDEN_SNIPER,황금 저격총,Golden Sniper
+ITEM_GOLDEN_SNIPER_DESC,느리지만 아주 멀리 꿰뚫는 강한 저격,"A slow, strong shot that pierces far"
+ITEM_BLACKHOLE_VACUUM,블랙홀 청소기,Black Hole Vacuum
+ITEM_BLACKHOLE_VACUUM_DESC,"약하지만 넓게, 주변 적과 진주를 빨아들인다",Weak but wide: sucks in fish and pearls around you
+ITEM_JETPACK_BOWLING,제트팩 볼링공,Jetpack Bowling
+ITEM_JETPACK_BOWLING_DESC,"느리지만 강한 볼링공 미사일, 멀리까지 쫓아가 펑",A slow but strong bowling-ball missile that chases far and booms
+ITEM_PLASMA_SATELLITE,플라즈마 위성,Plasma Satellite
+ITEM_PLASMA_SATELLITE_DESC,도는 위성이 좁은 레이저를 쏜다,An orbiting satellite fires narrow lasers
+ITEM_SNORKEL_GOGGLES,스노클 고글,Snorkel Goggles
+ITEM_SNORKEL_GOGGLES_DESC,진주를 더 멀리서 끌어온다,Pulls pearls in from further away
+SHOP_REGION_2,해적 소굴에 가면 열림,Opens after the Pirate Den
+SHOP_REGION_3,우주에 가면 열림,Opens after Space
+MODE_UNLOCK_AT,%s 클리어하면 열려요,Clear %s to open
+FIRST_FIND,처음 발견!,First find!
+SHOP_NEED_ENDLESS_5,무한 모드|5분 버티기,Endless|last 5 min
+SHOP_NEED_ENDLESS_10,무한 모드|10분 버티기,Endless|last 10 min
+SHOP_NEED_ENDLESS_15,무한 모드|15분 버티기,Endless|last 15 min
+SHOP_NEED_ENDLESS_20,무한 모드|20분 버티기,Endless|last 20 min
+SHOP_NEED_3_3,3-3 클리어,Clear 3-3
+SHOP_RESCUE,응급 구조,Emergency Rescue
+RESULT_TOO_SHORT,%d초는 버텨야 해초를 받아요,Last %d s to get seaweed
+HUD_ENDLESS_MULT,해초 ×%s,Seaweed ×%s
+RESULT_SCORE,%s점,%s pts
+RESULT_TILE_PEARLS,진주,Pearls
+RESULT_TILE_TIME,버틴 시간,Time
+RESULT_TILE_LEFTOVER,남은 재료,Leftovers
+RESULT_MORE,점수 상세 보기,Score details
+RESULT_WEAPONS,무기별 피해,Damage by weapon
+RESULT_ROW_BOSS,보스,Bosses
+RESULT_ROW_CLEAR,클리어,Clear
+RESULT_ROW_TOTAL,총점,Total
+RESULT_CONV,총점 %s ÷ %d × 배율 %s → 해초 +%d,Total %s ÷ %d × %s → seaweed +%d
+RESULT_CONV_CAP,(상한 %d),(cap %d)
+RESULT_CONV_FIRST,첫 클리어 보상 → 해초 +%d,First clear reward → seaweed +%d
+RESULT_GOT,이번 판 보상,This run
+RESULT_DETAIL_TITLE,점수 상세,Score details
+RESULT_CLOSE,닫기,Close
+RESULT_FIRST_BONUS,첫 클리어 보너스!,First clear bonus!
+RESULT_PLUS,+%s,+%s
+RESCUE_BUTTON,응급 구조!,Rescue!
+RESCUE_GIVE_UP,포기,Give up
+RESCUE_LEFT,남은 횟수 %d,%d left
+START_PICK_TITLE,시작 장비!,Starting gear!
+ITEM_BUFF_FIN_OIL,지느러미 오일,Fin Oil
+ITEM_BUFF_FIN_OIL_DESC,헤엄이 빨라진다,Swim faster
+ITEM_BUFF_BLUBBER,거북 등껍질,Turtle Shell
+ITEM_BUFF_BLUBBER_DESC,맞아도 덜 아프다,Hits hurt less
+ITEM_BUFF_RUBBER_GLOVES,꼬리 프로펠러,Tail Propeller
+ITEM_BUFF_RUBBER_GLOVES_DESC,대시를 더 자주 쓸 수 있다,Dash comes back sooner
+ITEM_BUFF_CONCH_HORN,소라고둥,Conch Shell
+ITEM_BUFF_CONCH_HORN_DESC,대시하면 주변 적을 밀쳐낸다,Dashing blasts nearby enemies away
+ITEM_BUFF_AIR_BUBBLE,공기 방울,Air Bubble
+ITEM_BUFF_AIR_BUBBLE_DESC,"방울이 공격을 한 번 막아 주고, 시간이 지나면 다시 생긴다","A bubble blocks one hit, then grows back"
+ITEM_BUFF_HOT_PEPPER,매너티의 용기,Manatee Courage
+ITEM_BUFF_HOT_PEPPER_DESC,모든 공격이 더 세진다,All attacks hit harder
+ITEM_BUFF_LUCKY_COIN,고대 행운 동전,Ancient Lucky Coin
+ITEM_BUFF_LUCKY_COIN_DESC,가끔 두 배짜리 큰 진주가 나온다,Some pearls come out big and count double
+DAILY_REPEAT_NOTE,오늘 해초는 첫 판에서 받았어요 (기록만 남아요),Today's seaweed came with your first run (record only)
+ALBUM_TITLE,지금까지 이야기,The Story So Far
+ALBUM_COUNT,모은 이야기 %d / %d,Pages collected %d / %d
+ALBUM_LOCK_NEW_GAME,새 게임에서,On a new game
+ALBUM_LOCK_START,%s 시작하면,Start %s
+ALBUM_TO_BE_CONTINUED,다음 이야기는 계속…,To be continued…
+ALBUM_PAGE_OPENING,첫 출근,First day on the job
+ALBUM_PAGE_SEA,부서진 조개 마을,The broken clam village
+ALBUM_PAGE_PIRATE,기우는 망루,The leaning watchtower
+ALBUM_PAGE_SPACE,고물 행성 정체,The junk planet jam
+ACH_STORY_ALL,사보 애독자,Company Newsletter Fan
+ACH_TOAST_HEAD,도전과제 달성!,Achievement unlocked!
+ACH_TOAST_SEAWEED,해초 +%d,Seaweed +%d
+ACH_TOAST_COSTUME,의상 획득,New outfit
+UPGRADE_BADGE,강화,Upgrade
+UPGRADE_DRAFT_DESC,이 무기의 재료를 넣어 강화한다,Feed this weapon's materials to upgrade it
+UPGRADE_DRAFT_NEED,재료 %d / %d,Materials %d / %d
+UPGRADE_DRAFT_GO,강화,Upgrade
+UPGRADE_DRAFT_BACK,넣은 재료를 누르면 돌려받아요,Tap a placed material to take it back
+LVUP_MAT_COUNTS,보유 %d · 투입 %d,Have %d · In %d
+STAGE_LOCK_PREV,이전 스테이지 클리어,Clear previous stage
+STAGE_MISSION_HP,HP %d↑,HP %d+
+STAGE_MISSION_FAST,보스 %d초 이내,Boss in %ds
+STAGE_MISSION_SCORE,점수 %d↑,Score %d+
+STAGE_MISSION_CRAFTS,조합 %d회↑,Craft %d+
+STAGE_MISSION_NO_CRAFT,조합 금지,No Craft
+STAGE_MISSION_BOSS,보스 격파,Defeat Boss
+STAGE_MISSION_JUNK,고물 %d개 부수기,Smash %d junk
+STAGE_MISSION_FIND,새 조합법 %d개,Find %d recipes
+STAGE_MISSION_NO_RESCUE,구조 없이 보스,Boss w/o rescue
+STAGE_MISSION_DROPPED,버린 무기 부수기,Smash old gear
+STAGE_MISSION_MULTI,한 번에 %d마리,%d at once
+STAGE_MISSION_LEVEL,무기 Lv%d,Weapon Lv%d
+STAGE_MISSION_METAL,금속 고물 %d개,%d metal junk
+STAGE_MISSION_HOLD,HP 50%%↑ %d분,HP 50%%+ for %d min
+STAGE_MISSION_HARD,하드 열기,Unlock Hard
+COSTUME_GENTLEMAN_HAT,영국 신사모,Gentleman Top Hat
+COSTUME_RIBBON_HAT,리본,Ribbon Bow
+COSTUME_FLOWER_CROWN,화관,Flower Crown
+COSTUME_KINDER_HAT,노란 유치원 모자,Yellow Kinder Cap
+COSTUME_VIKING_HELM,바이킹 투구,Viking Helmet
+COSTUME_BACK_MOSS,옅은 초록 이끼,Soft Moss Patch
+COSTUME_BACK_HERO_CAPE,매너티 M 망토,Super Manatee Cape
+COSTUME_BACK_SWORD,등에 멘 검,Back Broadsword
+COSTUME_BACK_WINDUP_KEY,대형 황금 태엽,Wind-Up Key
+COSTUME_BACK_ANGEL_WINGS,천사 날개,Angel Wings
+COSTUME_BACK_AIR_TANK,튜브 산소통,Twin Air Tank
+COSTUME_STAT_DAMAGE,공격력 +%d%%,Damage +%d%%
+COSTUME_STAT_SPEED,이동 속도 +%d%%,Move Speed +%d%%
+COSTUME_STAT_MAX_HP,최대 체력 +%d%%,Max HP +%d%%
+COSTUME_STAT_DASH_CUT,대시 쿨 -%d%%,Dash CD -%d%%
+COSTUME_STAT_MAGNET,자석 범위 +%d%%,Magnet +%d%%
+TUT_MT_HELLO_1,어이 신입! 오늘이 첫날이지?,"Hey, rookie! First day, huh?"
+TUT_MT_HELLO_2,이번 신입은 지느러미가 튼튼하면 좋겠는데!,Hope this new hire's got sturdy flippers!
+TUT_MT_HELLO_3,"자, {move}로 움직여봐!","Now, swim around with {move}!"
+TUT_MT_DASH_1,좋아! 급할 땐 {dash}나 우클릭으로 대시!,Nice! In a hurry? Dash with {dash} or right-click!
+TUT_MT_SMASH_1,우리 일은 철거야. 저 큰 조개를 좌클릭으로 망치질해서 부숴!,"Our job is demolition.
+Hammer that big clam with left-click!"
+TUT_MT_SMASHED_1,바로 그거야!,That's it!
+TUT_MT_SMASHED_2,큰 물체를 철거하면 레벨업 할 수 있어!,Demolish big things and you'll level up!
+TUT_MT_WARN_1,뭐야! 방해꾼이... 맞으면 아픈데!,What!? Pests... and they hurt!
+TUT_MT_WARN_2,여기 총 받아!,"Here, catch this gun!"
+TUT_MT_WARN_3,총은 알아서 조준하니까 너는 피해 다니면서 철거에만 집중해!,"The gun aims on its own.
+You just dodge and focus on demolition!"
+TUT_MT_WARN_4,"명심해라, 철거는 망치로, 방해꾼은 총으로 쫓는 거야.
+반대로 하지 말라고!","Remember: hammer for demolition, gun for pests.
+Don't mix them up!"
+TUT_MT_GATHER_1,더 몰려온다! 총 하나론 모자라겠어.,More are coming! One gun won't cut it.
+TUT_MT_GATHER_2,저 작은 고물도 좌클릭으로 부숴 봐. 장비 만들 재료가 나와!,"Smash that small junk with left-click too.
+It drops materials for gear!"
+TUT_MT_CRAFT_1,재료가 모였네! 재료로 새 장비를 만들 수 있어.,You've got materials! You can turn them into new gear.
+TUT_MT_CRAFT_2,"평소엔 보물상자를 열면 만들 수 있어.
+조합법대로 재료를 놓고 「만들기」!","On site, you build gear when you open a treasure chest.
+Place materials like the recipe, then hit ""Craft""!"
+TUT_MT_SHARK_1,좋아! 장비도 알아서 방해꾼을 공격해.,Good! Gear attacks pests on its own too.
+TUT_MT_SHARK_3,이거라면 상어가 와도 안심이지!,"With this, even a shark's no problem!"
+TUT_MT_SHARK_2,...이런... 피해 다니면서 총이랑 장비한테 맡겨!,"...Uh-oh...
+Keep dodging and leave it to your gun and gear!"
+TUT_MT_DONE_1,오... 해냈잖아...,Oh... you did it...
+TUT_MT_DONE_2,대단한 신입이군! 이쯤이면 되겠어. 첫 현장으로 가보자고!,"Impressive, rookie! That'll do. Let's head to your first site!"
+TALK_MENTORTEE,멘토티,Mentortee
+CONTRACT_TITLE,근로계약서,Employment Contract
+CONTRACT_COMPANY,매너티 철거 주식회사,Manatee Demolition Corp.
+CONTRACT_BODY,"신입 매너티는 바다에 떨어진 고물을 철거한다.
+급여는 해초로 지급한다.","The new manatee demolishes the junk that fell into the sea.
+Wages are paid in seaweed."
+CONTRACT_SIGN_PROMPT,매너티의 이름을 입력하세요,Enter the manatee's name
+CONTRACT_SIGN,서명하기,Sign
+BOOST_BADGE,매너티 강화,Boost
+SHOP_START_PICK,시작 무기 고르기,Start Weapon Pick
+SHOP_HAMMER,망치,Hammer
+SHOP_ABSORB,고물 흡수 범위,Junk Pull Range
+ACH_HARD_HEAD,장비 지급: 황금 망치,Issued: Golden Hammer
+ACH_LONG_TAIL,장비 지급: 장도리,Issued: Claw Hammer
+ACH_QUICK_FINS,장비 지급: 벽돌 망치,Issued: Brick Hammer
+ACH_JUNK_MAGNET,고물 자석,Junk Magnet
+STAGE_CARD_TITLE,스테이지 %s,Stage %s
+STAGE_CARD_GO,시작!,Start!
+STAGE_CARD_1_1,고물 부수기 → 재료 → 장비!,Junk → materials → gear!
+STAGE_CARD_1_2,노트의 ??? 조합법을 찾아봐!,Find the ??? recipes!
+STAGE_CARD_1_3,중간보스 = 큰 보물상자!,Mid-boss = big treasure chest!
+STAGE_CARD_2_1,칸이 꽉 차면 장비 바꾸기!,Slots full? Swap your gear!
+RESULT_ENDLESS_NEW_BEST,최고 기록! %d:%02d  (이전 %d:%02d),New best! %d:%02d  (was %d:%02d)
+RESULT_ENDLESS_FIRST_BEST,최고 기록! %d:%02d,New best! %d:%02d
+RESULT_ENDLESS_BEST,최고 기록 %d:%02d,Best %d:%02d
+CHALLENGE_LEVEL,%d단계,Level %d
+CHALLENGE_UNLOCK_PREV,%d단계 클리어하면 열려요,Clear level %d to open
+CHALLENGE_LENGTH,30:00에 최종보스 · 잡으면 클리어,Final boss at 30:00 · defeat it to clear
+CHALLENGE_BOSS_HP_BASE,최종보스 체력 ×1.5,Final boss HP ×1.5
+CHALLENGE_SHOP_ON,상점 강화 적용 · 시작은 고물 권총만,Shop upgrades on · junk pistol only at the start
+CHALLENGE_RULE_HARD,하드모드 (적 체력 ×1.3 · 어두움 · 함정),Hard mode (enemy HP ×1.3 · dark · hazards)
+CHALLENGE_RULE_ELITES,엘리트가 5분부터,Elites from 5:00
+CHALLENGE_RULE_JUNK_HP,고물이 단단함 (체력 +50%),Tough junk (HP +50%)
+CHALLENGE_RULE_ENEMY_HP,적 체력 +10%,Enemy HP +10%
+CHALLENGE_RULE_RARE_CHESTS,작은 보물상자가 드묾 (간격 ×1.5),Rare small chests (gap ×1.5)
+CHALLENGE_RULE_SWARM,적 무리 +10%,Swarm +10%
+CHALLENGE_RULE_ROTATION,10분마다 지역이 바뀜 (바다 → 해적 → 우주),Region changes every 10 min (sea → pirates → space)
+CHALLENGE_RULE_NO_RESCUE,응급 구조 없음,No emergency rescue
+CHALLENGE_RULE_ENEMY_SPEED,적 속도 +5%,Enemy speed +5%
+CHALLENGE_RULE_ELITE_PAIRS,엘리트가 2마리씩 · 중간보스도 엘리트,Elites in pairs · elite mid-bosses
+CHALLENGE_RULE_BOSS_HP,최종보스 체력 ×2,Final boss HP ×2
+CHALLENGE_NEW,새 규칙,New
+CHALLENGE_CLEARED,클리어!,Cleared!
+RESULT_CHALLENGE_NOTE,도전 %d단계 · 최고 기록 %d:%02d,Challenge level %d · best %d:%02d
+ACH_CHALLENGE_1,진급 시험 합격,Promotion Exam Passed
+ACH_CAT_DEMOLITION,철거 실적,Demolition
+ACH_JUNK_100,첫 철거,First Teardown
+ACH_JUNK_5000,철거 전문가,Demolition Expert
+ACH_BIG_FIRST,큰 건 수주,First Big Contract
+ACH_BIG_100,현장 소장,Site Manager
+ACH_CLAMS_30,조개 해체반,Clam Crew
+ACH_TOWERS_30,망루 해체반,Watchtower Crew
+ACH_PLANETS_30,행성 해체반,Planet Crew
+ACH_CHAIN_10,연쇄 발파,Chain Blast
+COSTUME_HARD_HAT,노란 안전모,Yellow Hard Hat
+COSTUME_WHITE_HARD_HAT,흰 안전모,White Hard Hat
+COSTUME_CONE_HAT,공사 고깔,Traffic Cone
+COSTUME_HEADLAMP,헤드랜턴,Headlamp
+COSTUME_WELDING_MASK,용접 마스크,Welding Mask
+COSTUME_BANDANA,현장 반다나,Site Bandana
+COSTUME_BACK_SAFETY_VEST,형광 안전 조끼,Hi-Vis Vest
+COSTUME_BACK_TOOL_BAG,공구 가방,Tool Bag
+COSTUME_BACK_BEACON,경광등,Warning Beacon
+COSTUME_BACK_COMPANY_FLAG,회사 깃발,Company Flag
+DECOR_CHALLENGE_TROPHY,도전 왕 소라,Champion Conch
+SHOP_NEED_CHALLENGE_5,도전 모드|5단계 클리어,Challenge|clear level 5
+SHOP_GROUP_BODY,매너티,Manatee
+SHOP_GROUP_JUNK,고물 수집,Junk Collecting
+SHOP_GROUP_START,판 시작,Run Start
+SHOP_GROUP_RUN,판 중,During Runs
+SHOP_NEED_TOOLBOX_2,공구함|Lv2,Toolbox|Lv2
+SHOP_NEED_TOOLBOX_3,공구함|Lv3,Toolbox|Lv3
+SHOP_TOOLBOX_DESC,단계를 올리면 강화가 더 열려요,Each level opens more upgrades
+SHOP_COMPASS,재료 나침반,Material Compass
+TOOLBOX_CHECKLIST,공구함 점검표,Toolbox Checklist
+TOOLBOX_NEXT_NEED,다음 단계: 강화 %d개 사기,Next level: buy %d upgrades
+TOOLBOX_ALL_DONE,다 모음,All Done
+BG_CLEAR,맑은 바다,Clear Sea
+BG_STORM,폭풍우 치는 밤,Stormy Night
+BG_POND,신선의 연못,Immortals' Pond
+BG_TEMPLE,가라앉은 신전,Sunken Temple
+BG_ICE,빙하 바다,Glacier Sea
+BG_KELP_GIANT,거대 다시마 숲,Giant Kelp Forest
+STAGE_CARD_HEAD,작업 지시,Work Order
+STAGE_CARD_SITE,현장  %s,Site  %s
+STAGE_CARD_DUE,기한 %d:%02d,Due %d:%02d
+STAGE_CARD_STAMP,APPROVED!,APPROVED!
+STAGE_CARD_STAMP_CORP,MANATEE DEMOLITION CORP.,MANATEE DEMOLITION CORP.
+STAGE_CARD_START,작업 시작 ▶,Start work ▶
+PAUSE_LEAVE_WARN,경고! 해초 0,Warning! 0 seaweed
+RESULT_INVOICE_DONE,작업 완료 정산서,Job Completion Invoice
+RESULT_INVOICE_STOP,작업 중단 정산서,Job Stopped Invoice
+RESULT_JOB_NO,No. %s,No. %s
+RESULT_COL_ITEM,항목,Item
+RESULT_COL_QTY,수량,Qty
+RESULT_COL_SCORE,점수,Score
+RESULT_SEAWEED_HAVE,보유 해초 %s,Seaweed owned %s
+MODES_BOARD,의뢰 게시판,Job Board
+MODES_JOB_NO,의뢰 No.%02d,Job No.%02d
+MODE_JOB_AT,%s 완료 후 의뢰 접수,Job comes in after %s
+MODE_CHALLENGE_JOB,하드 3-3 완료 후 의뢰 접수,Job comes in after Hard 3-3
+MODE_CUSTOM_NOTE,고른 것만으로 자유롭게,Free play with what you pick
+CHALLENGE_REGION_ROTATE,지역 순환,Region rotation
+CHALLENGE_BASE,기본,Base
+CHALLENGE_FROM,%d단계부터,From level %d
+CHALLENGE_BEST,최고 기록,Best
+CHALLENGE_NEW_BADGE,NEW,NEW
+CODEX_FOUND,발견 %d / %d,Found %d / %d
+CODEX_DONE,달성 %d / %d,Done %d / %d
+WS_SEAWEED_UNIT,해초,Seaweed

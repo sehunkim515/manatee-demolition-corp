@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "donut_hat"
+display_name = "COSTUME_DONUT_HAT"
+icon = ""
+slot = 0
+model = "res://assets/models/items/food/donut-sprinkles.glb"
+scale = Vector3(2.2, 2.2, 2.2)
+source = 0
+price = 300

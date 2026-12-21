@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "back_company_flag"
+display_name = "COSTUME_BACK_COMPANY_FLAG"
+icon = "back_company_flag"
+slot = 1
+model = "res://assets/models/player/costumes/back_company_flag.glb"
+sway = true
+source = 2
+stat = &"speed"
+stat_value = 0.03

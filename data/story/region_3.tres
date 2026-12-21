@@ -1,0 +1,217 @@
+[gd_resource type="Resource" script_class="Region" format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/region.gd" id="1_mdd7u"]
+[ext_resource type="Script" path="res://scripts/meta/stage.gd" id="2_4duer"]
+[ext_resource type="Script" path="res://scripts/meta/hard_mode.gd" id="3_hard"]
+[ext_resource type="Script" path="res://scripts/hazards/hazard_spec.gd" id="4_hspec"]
+[ext_resource type="Script" path="res://scripts/hazards/meteor_hazard.gd" id="5_meteor"]
+[ext_resource type="Resource" path="res://data/enemies/space_ufo_scout.tres" id="6_ufo"]
+[ext_resource type="Resource" path="res://data/enemies/space_rocket_dash.tres" id="7_rocket"]
+[ext_resource type="Resource" path="res://data/enemies/space_asteroid_goof.tres" id="8_goof"]
+[ext_resource type="Resource" path="res://data/enemies/space_midboss_cruiser.tres" id="9_cruiser"]
+[ext_resource type="Resource" path="res://data/enemies/space_cruiser_carrier.tres" id="10_carrier"]
+[ext_resource type="Resource" path="res://data/enemies/space_boss_mothership.tres" id="11_mothership"]
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="12_et"]
+[ext_resource type="Resource" path="res://data/enemies/space_alien_jelly.tres" id="13_jelly"]
+[ext_resource type="Resource" path="res://data/enemies/space_probe_drone.tres" id="14_drone"]
+[ext_resource type="Resource" path="res://data/enemies/space_crystal_crab.tres" id="15_crab"]
+[ext_resource type="Resource" path="res://data/enemies/space_midboss_drill.tres" id="16_drill"]
+
+[sub_resource type="Resource" id="Resource_r3s1"]
+script = ExtResource("2_4duer")
+id = "3-1"
+recipes = PackedStringArray("foam_ball", "sticky_bomb", "blackhole_vacuum", "whirl_ball", "tesla_orbit", "shock_soda", "battery_railgun", "jetpack_bowling", "duck_hat", "bomb_duck")
+length = 480.0
+timeline = {
+"blue_from": 60.0,
+"crab_from": 150.0,
+"eel_from": 285.0,
+"jelly_from": 99999.0,
+"manta_from": 99999.0,
+"mid_boss_order": ["shark", "blue_marlin"],
+"mid_boss_times": [195.0, 390.0],
+"octopus_at": 99999.0,
+"opening_ramp": 120.0,
+"opening_swarm": 0.3,
+"puffer_from": 90.0,
+"whale_at": 99999.0,
+"wave_first": 60.0
+}
+score_a = 14400
+score_b = 18700
+mission = 12
+mission_value = 20.0
+rewards = {
+"star2": {
+"seaweed": 20
+},
+"star3": {
+"seaweed": 40
+}
+}
+
+[sub_resource type="Resource" id="Resource_r3s2"]
+script = ExtResource("2_4duer")
+id = "3-2"
+recipes = PackedStringArray("plasma_satellite", "tesla_orbit", "whirl_ball", "flail_ball", "duck_hat", "fishing_plunger", "bomb_duck", "sticky_bomb", "strike_pins", "jetpack_bowling")
+length = 540.0
+timeline = {
+"blue_from": 60.0,
+"crab_from": 150.0,
+"eel_from": 210.0,
+"jelly_from": 480.0,
+"manta_from": 345.0,
+"mid_boss_order": ["shark", "blue_marlin", "anglerfish"],
+"mid_boss_times": [120.0, 270.0, 420.0],
+"octopus_at": 99999.0,
+"opening_ramp": 120.0,
+"opening_swarm": 0.3,
+"puffer_from": 105.0,
+"whale_at": 99999.0,
+"wave_first": 60.0
+}
+score_a = 17000
+score_b = 22100
+mission = 13
+mission_value = 300.0
+rewards = {
+"star2": {
+"seaweed": 20
+},
+"star3": {
+"seaweed": 50
+}
+}
+
+[sub_resource type="Resource" id="Resource_r3s3"]
+script = ExtResource("2_4duer")
+id = "3-3"
+recipes = PackedStringArray("plasma_satellite", "blackhole_vacuum", "jetpack_bowling", "battery_railgun", "quack_cannon", "bowling_slingshot", "plunger_grapple", "flail_ball", "tesla_orbit", "whirl_ball", "bomb_duck", "foam_ball")
+length = 660.0
+timeline = {
+"blue_from": 90.0,
+"crab_from": 270.0,
+"eel_from": 345.0,
+"jelly_from": 99999.0,
+"manta_from": 405.0,
+"mid_boss_order": ["shark", "blue_marlin", "anglerfish"],
+"mid_boss_times": [180.0, 300.0, 360.0],
+"octopus_at": 99999.0,
+"opening_ramp": 120.0,
+"opening_swarm": 0.3,
+"puffer_from": 195.0,
+"whale_at": 99999.0,
+"wave_first": 60.0
+}
+boss_stage = true
+boss_hp = 3.6
+boss_at = 480.0
+score_a = 19000
+score_b = 24700
+mission = 0
+mission_value = 0.0
+rewards = {
+"star2": {
+"seaweed": 40
+},
+"star3": {
+"costume": "",
+"seaweed": 100
+}
+}
+
+[sub_resource type="Resource" id="Haz_Meteor"]
+script = ExtResource("4_hspec")
+hazard = ExtResource("5_meteor")
+first = 12.0
+every = 9.0
+every_late = 6.0
+values = {
+"damage": 6,
+"rock_scale": 0.7,
+"width": 0.6
+}
+
+[sub_resource type="Resource" id="Hard_3"]
+script = ExtResource("3_hard")
+display_name = "REGION_SPACE_HARD"
+playlist = "space_hard"
+enemy_hp = 1.3
+game = {
+"opening_ramp": 0.0,
+"wave_first": 15.0
+}
+floor = {
+"aurora_a": Color(0.14, 0.07, 0.42, 1),
+"aurora_b": Color(0.06, 0.28, 0.52, 1),
+"aurora_strength": 0.62,
+"drift_speed": 0.5,
+"nebula_color": Color(0.16, 0.04, 0.22, 1),
+"shader": "res://shaders/space_floor.gdshader",
+"star_density": 0.72,
+"void_color": Color(0.005, 0.006, 0.022, 1)
+}
+environment = {
+"ambient_light_color": Color(0.55, 0.48, 0.9, 1),
+"ambient_light_energy": 0.45,
+"background_color": Color(0.02, 0.015, 0.07, 1),
+"fog_light_color": Color(0.06, 0.04, 0.15, 1)
+}
+sun = {
+"light_color": Color(0.78, 0.72, 1, 1),
+"light_energy": 0.55
+}
+player_light = {
+"light_color": Color(0.7, 0.92, 1, 1),
+"light_energy": 2.6,
+"omni_attenuation": 1.2,
+"omni_range": 10.5
+}
+hazards = [SubResource("Haz_Meteor")]
+
+[resource]
+script = ExtResource("1_mdd7u")
+big_targets = true
+big_target_set = "planets"
+id = 3
+display_name = "REGION_SPACE"
+playlist = "space"
+enemies = {
+"clownfish": ExtResource("6_ufo"),
+"blue_marlin": ExtResource("10_carrier"),
+"crab": ExtResource("15_crab"),
+"anglerfish": ExtResource("16_drill"),
+"eel": ExtResource("7_rocket"),
+"fish_blue": ExtResource("14_drone"),
+"fish_brown": ExtResource("6_ufo"),
+"jellyfish": ExtResource("13_jelly"),
+"manta_ray": ExtResource("14_drone"),
+"giant_octopus": ExtResource("11_mothership"),
+"pufferfish": ExtResource("8_goof"),
+"mackerel": ExtResource("6_ufo"),
+"shark": ExtResource("9_cruiser")
+}
+arena = {
+"theme": "space",
+"world_seed": 9
+}
+floor = {
+"aurora_a": Color(0.04, 0.28, 0.34, 1),
+"aurora_b": Color(0.1, 0.44, 0.42, 1),
+"aurora_strength": 0.52,
+"drift_speed": 0.42,
+"nebula_color": Color(0.11, 0.04, 0.18, 1),
+"shader": "res://shaders/space_floor.gdshader",
+"star_density": 0.65,
+"void_color": Color(0.006, 0.008, 0.024, 1)
+}
+environment = {
+"background_color": Color(0.025, 0.02, 0.09, 1),
+"fog_light_color": Color(0.08, 0.08, 0.22, 1)
+}
+enemy_pool = Array[ExtResource("12_et")]([ExtResource("6_ufo"), ExtResource("7_rocket"), ExtResource("8_goof"), ExtResource("13_jelly"), ExtResource("14_drone"), ExtResource("15_crab")])
+mid_bosses = Array[ExtResource("12_et")]([ExtResource("9_cruiser"), ExtResource("10_carrier"), ExtResource("16_drill")])
+boss = "giant_octopus"
+key_item = "key_space"
+stages = Array[ExtResource("2_4duer")]([SubResource("Resource_r3s1"), SubResource("Resource_r3s2"), SubResource("Resource_r3s3")])
+hard = SubResource("Hard_3")

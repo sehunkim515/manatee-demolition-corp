@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "flower_crown"
+display_name = "COSTUME_FLOWER_CROWN"
+icon = "flower_crown"
+slot = 0
+model = "res://assets/models/player/costumes/flower_crown.glb"
+source = 0
+price = 200
+stat = &"max_hp"
+stat_value = 0.03

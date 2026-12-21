@@ -1,0 +1,218 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/workshop/workshop.gd" id="1_vhj2g"]
+[ext_resource type="Shader" path="res://shaders/sand.gdshader" id="2_eunlo"]
+[ext_resource type="Script" path="res://scripts/seafloor.gd" id="3_b52nt"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/canopy_c.glb" id="4_im2uh"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/kaykit/table_medium_long.glb" id="5_wwt6y"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/toolbox_c.glb" id="6_71lnc"]
+[ext_resource type="Script" path="res://scripts/workshop/workshop_prop.gd" id="7_8mhr2"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/tools/hammer04.glb" id="8_pc8la"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/tools/bucket01.glb" id="9_7h2ie"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/pirate/rocks_sand_a.glb" id="10_die2s"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/blueprint_board_c.glb" id="11_s61yh"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/mabaci/bookcase.glb" id="12_nvxrf"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/pirate/crate.glb" id="13_0ynxv"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/mabaci/books.glb" id="14_4bviy"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/bed_c.glb" id="15_onp1y"]
+[ext_resource type="PackedScene" path="res://assets/models/player/manatee.glb" id="16_7iqpr"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/door_c.glb" id="17_g3men"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/aquarium.glb" id="18_8tqn8"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/clownfish.glb" id="19_wqlut"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/kelp_pot.glb" id="20_dbrwu"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/props/coral_lamp.glb" id="21_vlhm8"]
+[ext_resource type="PackedScene" path="res://assets/models/misc/workshop/pirate/barrel.glb" id="22_7twiq"]
+
+[sub_resource type="Environment" id="Environment_3yowi"]
+background_mode = 1
+background_color = Color(0.06, 0.28, 0.42, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.45, 0.68, 0.82, 1)
+ambient_light_energy = 0.6
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.6
+fog_enabled = true
+fog_light_color = Color(0.12, 0.4, 0.55, 1)
+fog_density = 0.045
+adjustment_enabled = true
+adjustment_brightness = 1.03
+adjustment_contrast = 1.08
+adjustment_saturation = 1.10
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_h5npl"]
+render_priority = 0
+shader = ExtResource("2_eunlo")
+shader_parameter/sand_light = null
+shader_parameter/sand_mid = null
+shader_parameter/sand_dark = null
+shader_parameter/ripple_strength = null
+shader_parameter/ripple_scale = null
+shader_parameter/caustic_color = null
+shader_parameter/caustic_strength = null
+shader_parameter/caustic_scale = null
+shader_parameter/caustic_speed = null
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_uwd3c"]
+material = SubResource("ShaderMaterial_h5npl")
+size = Vector2(80, 80)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xxf1w"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.85, 0.96, 1, 0.4)
+
+[sub_resource type="SphereMesh" id="SphereMesh_ecb1i"]
+material = SubResource("StandardMaterial3D_xxf1w")
+radius = 0.05
+height = 0.1
+radial_segments = 8
+rings = 4
+
+[node name="WorkshopC" type="Node3D" unique_id=1413254322]
+script = ExtResource("1_vhj2g")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1790574778]
+environment = SubResource("Environment_3yowi")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=348560817]
+transform = Transform3D(0.8660254, 0.40957603, -0.28678823, 0, 0.57357645, 0.81915206, 0.5, -0.7094065, 0.49673176, 0, 0, 0)
+light_color = Color(0.8, 0.93, 1, 1)
+shadow_enabled = true
+
+[node name="RimLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, -0.234736, 0.441474, 0, 0.882948, 0.469472, -0.5, 0.406574, -0.764655, 0, 6, -8)
+light_color = Color(0.58, 0.92, 1, 1)
+light_energy = 0.48
+shadow_enabled = false
+
+[node name="Camera" type="Camera3D" parent="." unique_id=1998887871]
+transform = Transform3D(0.99864644, -0.0074958624, 0.051469866, 0, 0.9895609, 0.14411563, -0.052012835, -0.14392056, 0.98822147, 0.5, 2.7, 9.6)
+fov = 45.0
+
+[node name="Floor" type="MeshInstance3D" parent="." unique_id=505746755]
+mesh = SubResource("PlaneMesh_uwd3c")
+
+[node name="Center" type="Node3D" parent="." unique_id=1395999707]
+
+[node name="Seafloor" type="Node3D" parent="." unique_id=507919288 node_paths=PackedStringArray("target", "floor_mesh")]
+script = ExtResource("3_b52nt")
+target = NodePath("../Center")
+floor_mesh = NodePath("../Floor")
+world_seed = 11
+clear_radius = 7.5
+
+[node name="Canopy" type="Node3D" parent="." unique_id=1763132971 instance=ExtResource("4_im2uh")]
+transform = Transform3D(0.99026805, 0, 0.1391731, 0, 1, 0, -0.1391731, 0, 0.99026805, -1.6, 0, -1.4)
+metadata/vertex_colour = true
+
+[node name="Workbench" type="Node3D" parent="." unique_id=275480834 instance=ExtResource("5_wwt6y")]
+transform = Transform3D(0.84172785, 0, 0.118297145, 0, 0.85, 0, -0.118297145, 0, 0.84172785, -1.6, 0, -1.4)
+
+[node name="Toolbox" type="Node3D" parent="." unique_id=966491269 instance=ExtResource("6_71lnc")]
+transform = Transform3D(0.9659258, 0, 0.25881904, 0, 1, 0, -0.25881904, 0, 0.9659258, -2.2, 0.85, -1.3)
+metadata/vertex_colour = true
+
+[node name="Prop_toolbox" type="Area3D" parent="Toolbox" unique_id=933912002]
+script = ExtResource("7_8mhr2")
+action = &"toolbox"
+label = "NAV_TOOLBOX"
+
+[node name="Mallet" type="Node3D" parent="." unique_id=1153934789 instance=ExtResource("8_pc8la")]
+transform = Transform3D(2.1650634, 1.25, -5.4639237e-08, 0, -1.09278474e-07, -2.5, -1.25, 2.1650634, -9.463793e-08, -0.8, 0.87, -1)
+
+[node name="Bucket" type="Node3D" parent="." unique_id=1867966113 instance=ExtResource("9_7h2ie")]
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -3.3, 0, 0.2)
+
+[node name="BoardRock" type="Node3D" parent="." unique_id=323151560 instance=ExtResource("10_die2s")]
+transform = Transform3D(0.5638156, 0, -0.20521209, 0, 0.6, 0, 0.20521209, 0, 0.5638156, 3.4, 0, -3.4)
+
+[node name="BlueprintBoard" type="Node3D" parent="." unique_id=1444460330 instance=ExtResource("11_s61yh")]
+transform = Transform3D(0.95105654, 0, -0.309017, 0, 1, 0, 0.309017, 0, 0.95105654, 2.6, 0, -2.1)
+metadata/vertex_colour = true
+
+[node name="Prop_blueprint" type="Area3D" parent="BlueprintBoard" unique_id=598561014]
+script = ExtResource("7_8mhr2")
+
+[node name="Bookcase" type="Node3D" parent="." unique_id=2025529606 instance=ExtResource("12_nvxrf")]
+transform = Transform3D(1.5320889, 0, -1.2855752, 0, 2, 0, 1.2855752, 0, 1.5320889, 4.1, 0, -1)
+
+[node name="Prop_codex" type="Area3D" parent="Bookcase" unique_id=1244997276]
+script = ExtResource("7_8mhr2")
+action = &"codex"
+label = "PROP_SHELF_C"
+
+[node name="Crate" type="Node3D" parent="." unique_id=1453148209 instance=ExtResource("13_0ynxv")]
+transform = Transform3D(0.47631398, 0, -0.275, 0, 0.55, 0, 0.275, 0, 0.47631398, 5.6, 0, -3)
+
+[node name="BookPile" type="Node3D" parent="." unique_id=778441634 instance=ExtResource("14_4bviy")]
+transform = Transform3D(1.9696155, 0, -0.34729636, 0, 2, 0, 0.34729636, 0, 1.9696155, 5.6, 0.75, -3)
+
+[node name="Hammock" type="Node3D" parent="." unique_id=1251160795 instance=ExtResource("15_onp1y")]
+transform = Transform3D(0.4694716, 0, 0.88294756, 0, 1, 0, -0.88294756, 0, 0.4694716, -4.6, 0, 0.6)
+metadata/vertex_colour = true
+
+[node name="SleepyManatee" type="Node3D" parent="." unique_id=1712478831]
+transform = Transform3D(0.4694716, 0, 0.88294756, 0, 1, 0, -0.88294756, 0, 0.4694716, -4.6, 1.25, 0.6)
+
+[node name="Body" type="Node3D" parent="SleepyManatee" unique_id=155102767 instance=ExtResource("16_7iqpr")]
+transform = Transform3D(3.961597e-08, -0.42261833, -0.90630776, -1.8473234e-08, -0.90630776, 0.42261833, -1, 0, -4.371139e-08, 0, 0, 0)
+metadata/vertex_colour = true
+
+[node name="Prop_pet" type="Area3D" parent="SleepyManatee" unique_id=1840376961]
+script = ExtResource("7_8mhr2")
+action = &"pet"
+label = "PROP_MANATEE"
+
+[node name="Door" type="Node3D" parent="." unique_id=2080114765 instance=ExtResource("17_g3men")]
+transform = Transform3D(0.76604444, 0, -0.6427876, 0, 1, 0, 0.6427876, 0, 0.76604444, 4.3, 0, 2.7)
+metadata/vertex_colour = true
+
+[node name="Prop_door" type="Area3D" parent="Door" unique_id=1108832260]
+script = ExtResource("7_8mhr2")
+action = &"door"
+label = "PROP_DOOR_C"
+
+[node name="Aquarium" type="Node3D" parent="." unique_id=1187617891 instance=ExtResource("18_8tqn8")]
+transform = Transform3D(0.90630776, 0, 0.42261827, 0, 1, 0, -0.42261827, 0, 0.90630776, -2.9, 0, 1.6)
+metadata/vertex_colour = true
+
+[node name="Prop_aquarium" type="Area3D" parent="Aquarium" unique_id=2025563129]
+script = ExtResource("7_8mhr2")
+action = &"aquarium"
+label = "NAV_AQUARIUM_TITLE"
+
+[node name="ThiefFish0" type="Node3D" parent="." unique_id=412010515 instance=ExtResource("19_wqlut")]
+transform = Transform3D(-0.11833313, 0, 0.25376618, 0, 0.28, 0, -0.25376618, 0, -0.11833313, -3.1718924, 1.3, 1.7267855)
+metadata/tank = true
+
+[node name="ThiefFish1" type="Node3D" parent="." unique_id=2046416472 instance=ExtResource("19_wqlut")]
+transform = Transform3D(0.118333094, 0, -0.25376618, 0, 0.28, 0, 0.25376618, 0, 0.118333094, -2.6281078, 1.5, 1.4732145)
+metadata/tank = true
+
+[node name="KelpPot" type="Node3D" parent="." unique_id=2126879347 instance=ExtResource("20_dbrwu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0, -2.9)
+metadata/vertex_colour = true
+
+[node name="CoralLamp" type="Node3D" parent="." unique_id=122841206 instance=ExtResource("21_vlhm8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.2, 0, -1.6)
+metadata/vertex_colour = true
+
+[node name="Barrel" type="Node3D" parent="." unique_id=1404471804 instance=ExtResource("22_7twiq")]
+transform = Transform3D(0.49240386, 0, 0.08682409, 0, 0.5, 0, -0.08682409, 0, 0.49240386, 6.4, 0, -2)
+
+[node name="Bubbles" type="CPUParticles3D" parent="." unique_id=2005364485]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
+amount = 50
+lifetime = 6.0
+preprocess = 6.0
+mesh = SubResource("SphereMesh_ecb1i")
+emission_shape = 3
+emission_box_extents = Vector3(7, 0.2, 4)
+direction = Vector3(0, 1, 0)
+spread = 8.0
+gravity = Vector3(0, 0.25, 0)
+initial_velocity_min = 0.3
+initial_velocity_max = 0.7
+scale_amount_min = 0.6
+scale_amount_max = 1.4

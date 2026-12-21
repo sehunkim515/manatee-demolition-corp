@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Decor" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/decor.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "clam_shell"
+display_name = "DECOR_CLAM"
+spot = 2
+model = "res://assets/models/misc/seafloor/clam_shell.glb"
+price = 20
+offset = Vector3(0, -0.42, 0)
+rotation_deg = Vector3(0, 0, 0)
+scale = 0.8

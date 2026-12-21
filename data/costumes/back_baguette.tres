@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "back_baguette"
+display_name = "COSTUME_BACK_BAGUETTE"
+icon = ""
+slot = 1
+model = "res://assets/models/items/food/loaf-baguette.glb"
+rotation_deg = Vector3(0, 90, 0)
+scale = Vector3(1.3, 1.3, 1.3)
+source = 1
+codex_kinds = 8

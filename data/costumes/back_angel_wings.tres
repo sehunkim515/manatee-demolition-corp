@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "back_angel_wings"
+display_name = "COSTUME_BACK_ANGEL_WINGS"
+icon = "back_angel_wings"
+slot = 1
+model = "res://assets/models/player/costumes/back_angel_wings.glb"
+sway = true
+source = 0
+price = 450
+stat = &"max_hp"
+stat_value = 0.05

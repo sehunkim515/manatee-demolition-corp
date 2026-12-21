@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "headband"
+display_name = "COSTUME_HEADBAND"
+icon = ""
+slot = 0
+model = "res://assets/models/player/hats/headband.glb"
+offset = Vector3(0, -0.108, 0)
+source = 0
+price = 20

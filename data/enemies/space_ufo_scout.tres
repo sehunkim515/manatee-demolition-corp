@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EnemyType" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/space_ufo_scout.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_SPACE_UFO_SCOUT"
+region = 3
+behavior = 0
+hp = 3.0
+speed = 2.6
+contact_damage = 12
+radius = 0.4
+model_scale = 1.35
+swim_height = 0.45
+bob = 0.08
+comic_launch = true
+pearls = 1
+pearl_value = 1
+pop_size = 0.9
+group_min = 3
+group_max = 5

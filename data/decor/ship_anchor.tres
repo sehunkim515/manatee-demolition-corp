@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Decor" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/decor.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ship_anchor"
+display_name = "DECOR_ANCHOR"
+spot = 0
+model = "res://assets/models/misc/seafloor/ship_anchor.glb"
+price = 300
+endless_time = 600
+offset = Vector3(0, 0.38, 0)
+rotation_deg = Vector3(-68, 18, 0)
+scale = 0.75

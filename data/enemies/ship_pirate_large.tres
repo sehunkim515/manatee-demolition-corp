@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/ship_pirate_large.glb" id="2"]
+
+[ext_resource type="Script" path="res://scripts/enemies/temp_boss.gd" id="tb"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_SHIP_PIRATE_LARGE"
+region = 2
+behavior = 6
+boss_script = ExtResource("tb")
+music = "pirate_boss_04"
+mid_boss = true
+drops_chest = true
+hp = 145.0
+speed = 1.95
+contact_damage = 28
+radius = 1.35
+swim_height = 0.0
+knockback_resist = 0.95
+bob = 0.06
+sink_on_death = true
+pearls = 7
+pearl_value = 1
+pop_size = 2.5
+charge_range = 8.0
+windup_time = 1.0
+dash_speed = 11.0
+dash_time = 0.75
+rest_time = 1.2
+boss_patterns = PackedStringArray("ram", "cannon", "shockwave")
+pattern_damage = 18
+ram_every = 6.0

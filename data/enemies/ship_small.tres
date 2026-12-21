@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/ship_small.glb" id="2"]
+
+[ext_resource type="Script" path="res://scripts/enemies/temp_boss.gd" id="tb"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_SHIP_SMALL"
+region = 2
+behavior = 6
+boss_script = ExtResource("tb")
+music = "pirate_boss_02"
+mid_boss = true
+drops_chest = true
+hp = 72.0
+speed = 2.3
+contact_damage = 25
+radius = 1.05
+swim_height = 0.0
+knockback_resist = 0.92
+bob = 0.08
+sink_on_death = true
+pearls = 5
+pearl_value = 1
+pop_size = 1.9
+charge_range = 7.5
+windup_time = 0.95
+dash_speed = 12.0
+dash_time = 0.7
+rest_time = 1.2
+boss_patterns = PackedStringArray("ram", "strike")
+pattern_damage = 16
+ram_every = 6.0

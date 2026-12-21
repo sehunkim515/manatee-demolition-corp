@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/space_cruiser_carrier.glb" id="2"]
+[ext_resource type="Resource" path="res://data/enemies/space_ufo_scout.tres" id="3"]
+
+[ext_resource type="Script" path="res://scripts/enemies/temp_boss.gd" id="tb"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_SPACE_CRUISER_CARRIER"
+region = 3
+behavior = 6
+boss_script = ExtResource("tb")
+music = "space_boss_04"
+mid_boss = true
+drops_chest = true
+hp = 125.0
+speed = 1.8
+contact_damage = 25
+radius = 1.2
+swim_height = 0.4
+knockback_resist = 0.94
+bob = 0.08
+pearls = 7
+pearl_value = 1
+pop_size = 2.4
+windup_time = 1.1
+rest_time = 1.4
+ram_every = 6.5
+summon_type = ExtResource("3")
+summon_count = 7
+summon_ring = 6.5
+boss_patterns = PackedStringArray("summon", "strike")
+pattern_damage = 17

@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="EnemyType" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/pirate_dasher.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_PIRATE_DASHER"
+region = 2
+behavior = 1
+hp = 5.5
+speed = 2.6
+contact_damage = 10
+radius = 0.58
+model_scale = 1.45
+swim_height = 0.0
+vertex_colors = true
+bob = 0.07
+comic_launch = true
+pearls = 1
+pearl_value = 1
+pop_size = 1.0
+group_min = 2
+group_max = 4
+charge_range = 6.2
+windup_time = 0.55
+dash_speed = 9.0
+dash_time = 0.45
+rest_time = 0.85

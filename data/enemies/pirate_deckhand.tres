@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="EnemyType" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/pirate_deckhand.glb" id="2"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_PIRATE_DECKHAND"
+region = 2
+behavior = 0
+hp = 2.5
+speed = 2.5
+contact_damage = 11
+radius = 0.55
+model_scale = 1.5
+swim_height = 0.0
+vertex_colors = true
+bob = 0.06
+comic_launch = true
+pearls = 1
+pearl_value = 1
+pop_size = 0.9
+group_min = 3
+group_max = 5

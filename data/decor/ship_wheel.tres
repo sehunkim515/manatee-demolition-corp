@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Decor" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/decor.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "ship_wheel"
+display_name = "DECOR_SHIP_WHEEL"
+spot = 2
+model = "res://assets/models/misc/seafloor/ship_wheel.glb"
+price = 200
+endless_time = 300
+offset = Vector3(0, -0.35, 0)
+rotation_deg = Vector3(0, 0, 0)
+scale = 0.75

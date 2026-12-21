@@ -1,0 +1,74 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/manatee.gd" id="1_manatee"]
+[ext_resource type="PackedScene" path="res://assets/models/player/manatee.glb" id="2_model"]
+[ext_resource type="Script" path="res://scripts/follow_camera.gd" id="3_cam"]
+[ext_resource type="Script" path="res://scripts/arena.gd" id="4_floor"]
+[ext_resource type="Shader" path="res://shaders/sand.gdshader" id="5_sand"]
+[ext_resource type="Script" path="res://scripts/game/game.gd" id="6_game"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.11, 0.38, 0.45, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.62, 0.78, 0.80, 1)
+ambient_light_energy = 0.6
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.25
+glow_bloom = 0.04
+glow_hdr_threshold = 1.1
+fog_enabled = true
+fog_light_color = Color(0.30, 0.62, 0.66, 1)
+fog_density = 0.014
+fog_sky_affect = 0.0
+adjustment_enabled = true
+adjustment_brightness = 1.03
+adjustment_contrast = 1.09
+adjustment_saturation = 1.12
+
+[sub_resource type="ShaderMaterial" id="SandMat"]
+shader = ExtResource("5_sand")
+
+[sub_resource type="PlaneMesh" id="FloorMesh"]
+material = SubResource("SandMat")
+size = Vector2(160, 160)
+
+[node name="Main" type="Node3D"]
+script = ExtResource("6_game")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.41, 0.287, 0, 0.574, 0.819, -0.5, -0.709, 0.497, 0, 10, 0)
+light_color = Color(1, 0.95, 0.84, 1)
+light_energy = 1.2
+shadow_enabled = true
+
+[node name="RimLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, -0.234736, 0.441474, 0, 0.882948, 0.469472, -0.5, 0.406574, -0.764655, 0, 8, -10)
+light_color = Color(0.55, 0.9, 1, 1)
+light_energy = 0.45
+shadow_enabled = false
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+mesh = SubResource("FloorMesh")
+
+[node name="Arena" type="Node3D" parent="."]
+script = ExtResource("4_floor")
+
+[node name="Manatee" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3, 0)
+script = ExtResource("1_manatee")
+
+[node name="Visual" type="Node3D" parent="Manatee"]
+
+[node name="Model" parent="Manatee/Visual" instance=ExtResource("2_model")]
+
+[node name="Camera" type="Camera3D" parent="." node_paths=PackedStringArray("target")]
+transform = Transform3D(1, 0, 0, 0, 0.447, 0.894, 0, -0.894, 0.447, 0, 13.3, 6.0)
+fov = 50.0
+far = 120.0
+script = ExtResource("3_cam")
+target = NodePath("../Manatee")

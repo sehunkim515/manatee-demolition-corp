@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "welding_mask"
+display_name = "COSTUME_WELDING_MASK"
+icon = "welding_mask"
+slot = 0
+model = "res://assets/models/player/costumes/welding_mask.glb"
+source = 2
+stat = &"damage"
+stat_value = 0.03

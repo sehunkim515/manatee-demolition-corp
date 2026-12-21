@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="Decor" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/decor.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "dried_fish"
+display_name = "DECOR_FISH"
+spot = 2
+model = "res://assets/models/items/food/fish.glb"
+price = 15
+offset = Vector3(0, -0.38, 0.19)
+rotation_deg = Vector3(-90, 0, 0)
+scale = 1.2

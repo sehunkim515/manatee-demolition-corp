@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "lucky_duck"
+display_name = "COSTUME_LUCKY_DUCK"
+icon = "rubber_duck"
+slot = 0
+model = "res://assets/models/items/rubber_duck.glb"
+scale = Vector3(0.35, 0.35, 0.35)
+vertex_colours = true
+source = 1
+codex_kinds = 0
+look_effect = &"rainbow_bullets"
+dash_fx = &"rainbow"
+stat = &"damage"
+stat_value = 0.01

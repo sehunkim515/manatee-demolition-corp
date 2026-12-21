@@ -1,0 +1,233 @@
+[gd_scene load_steps=16 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/title.gd" id="1_title"]
+[ext_resource type="Theme" path="res://assets/ui/menu_theme.tres" id="2_theme"]
+[ext_resource type="Script" path="res://scripts/ui/showcase_manatee.gd" id="3_mana"]
+[ext_resource type="Shader" path="res://shaders/sand.gdshader" id="4_sand"]
+[ext_resource type="Script" path="res://scripts/seafloor.gd" id="5_floor"]
+[ext_resource type="Theme" path="res://assets/ui/theme.tres" id="6_paper_theme"]
+[ext_resource type="Texture2D" path="res://assets/ui/logo/manatee_demolition_corp.png" id="7_logo"]
+
+[sub_resource type="Environment" id="Env"]
+background_mode = 1
+background_color = Color(0.06, 0.28, 0.42, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.7, 0.73, 0.76, 1)
+ambient_light_energy = 0.55
+tonemap_mode = 2
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.12, 0.4, 0.55, 1)
+fog_density = 1.0
+fog_depth_curve = 0.7
+fog_depth_begin = 6.0
+fog_depth_end = 34.0
+fog_sky_affect = 1.0
+adjustment_enabled = true
+adjustment_brightness = 1.03
+adjustment_contrast = 1.08
+adjustment_saturation = 1.0
+
+[sub_resource type="ShaderMaterial" id="SandMat"]
+shader = ExtResource("4_sand")
+
+[sub_resource type="PlaneMesh" id="FloorMesh"]
+material = SubResource("SandMat")
+size = Vector2(80, 80)
+
+[sub_resource type="StandardMaterial3D" id="BubbleMat"]
+transparency = 1
+shading_mode = 0
+albedo_color = Color(0.85, 0.96, 1, 0.4)
+
+[sub_resource type="SphereMesh" id="BubbleMesh"]
+material = SubResource("BubbleMat")
+radius = 0.05
+height = 0.1
+radial_segments = 8
+rings = 4
+
+[sub_resource type="Curve" id="BubbleScale"]
+_data = [Vector2(0, 0.3), 0.0, 0.0, 0, 0, Vector2(0.15, 1), 0.0, 0.0, 0, 0, Vector2(1, 1.3), 0.0, 0.0, 0, 0]
+point_count = 3
+
+[sub_resource type="StyleBoxFlat" id="BadgeStyle"]
+content_margin_left = 18.0
+content_margin_top = 4.0
+content_margin_right = 18.0
+content_margin_bottom = 7.0
+bg_color = Color(0.93, 0.32, 0.28, 1)
+border_width_left = 4
+border_width_top = 4
+border_width_right = 4
+border_width_bottom = 7
+border_color = Color(0.168627, 0.129412, 0.094118, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+corner_detail = 6
+
+[node name="Title" type="Node3D"]
+script = ExtResource("1_title")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Env")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866, -0.41, 0.287, 0, 0.574, 0.819, -0.5, -0.709, 0.497, 0, 10, 0)
+light_color = Color(1, 0.97, 0.92, 1)
+shadow_enabled = true
+
+[node name="RimLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.866025, -0.234736, 0.441474, 0, 0.882948, 0.469472, -0.5, 0.406574, -0.764655, 0, 6, -8)
+light_color = Color(0.85, 0.9, 1, 1)
+light_energy = 0.35
+shadow_enabled = false
+
+[node name="Floor" type="MeshInstance3D" parent="."]
+mesh = SubResource("FloorMesh")
+
+[node name="Seafloor" type="Node3D" parent="."]
+script = ExtResource("5_floor")
+clear_radius = 6.5
+
+[node name="Manatee" type="Node3D" parent="."]
+transform = Transform3D(0.423, 0, -0.906, 0, 1, 0, 0.906, 0, 0.423, 0, 1.38, 0)
+script = ExtResource("3_mana")
+weed_spots = Array[Vector3]([Vector3(-2.3, 0, 1.6), Vector3(1.5, 0, 2.2), Vector3(-1.2, 0, 3.0)])
+weed_height = Vector2(0.55, 1.05)
+
+[node name="Bubbles" type="CPUParticles3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 1.5)
+amount = 60
+lifetime = 6.0
+preprocess = 6.0
+mesh = SubResource("BubbleMesh")
+emission_shape = 3
+emission_box_extents = Vector3(7, 0.2, 4)
+direction = Vector3(0, 1, 0)
+spread = 8.0
+gravity = Vector3(0, 0.25, 0)
+initial_velocity_min = 0.3
+initial_velocity_max = 0.7
+scale_amount_min = 0.6
+scale_amount_max = 1.4
+scale_amount_curve = SubResource("BubbleScale")
+
+[node name="Camera" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.65, 2.18, -4.65)
+fov = 40.0
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Root" type="Control" parent="UI"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme = ExtResource("2_theme")
+
+[node name="Left" type="VBoxContainer" parent="UI/Root"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 88.0
+offset_top = 48.0
+offset_right = 640.0
+offset_bottom = -48.0
+grow_vertical = 2
+theme_override_constants/separation = 0
+
+[node name="TopSpacer" type="Control" parent="UI/Root/Left"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 0.65
+mouse_filter = 2
+
+[node name="TitleBox" type="VBoxContainer" parent="UI/Root/Left"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="Badge" type="PanelContainer" parent="UI/Root/Left/TitleBox"]
+unique_name_in_owner = true
+layout_mode = 2
+visible = false
+size_flags_horizontal = 0
+theme_override_styles/panel = SubResource("BadgeStyle")
+
+[node name="BadgeLabel" type="Label" parent="UI/Root/Left/TitleBox/Badge"]
+layout_mode = 2
+theme_type_variation = &"HeaderLabel"
+theme_override_font_sizes/font_size = 24
+theme_override_constants/outline_size = 8
+text = "TITLE_LOGO_TOP"
+
+[node name="TitleLogo" type="TextureRect" parent="UI/Root/Left/TitleBox"]
+unique_name_in_owner = true
+texture_filter = 5
+custom_minimum_size = Vector2(640, 184)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_filter = 2
+texture = ExtResource("7_logo")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Spacer" type="Control" parent="UI/Root/Left"]
+custom_minimum_size = Vector2(0, 30)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Buttons" type="VBoxContainer" parent="UI/Root/Left"]
+layout_mode = 2
+size_flags_horizontal = 0
+theme = ExtResource("6_paper_theme")
+theme_override_constants/separation = 14
+
+[node name="PrimaryRow" type="HBoxContainer" parent="UI/Root/Left/Buttons"]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="ContinueButton" type="Button" parent="UI/Root/Left/Buttons/PrimaryRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(216, 66)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "CONTINUE"
+
+[node name="NewGameButton" type="Button" parent="UI/Root/Left/Buttons/PrimaryRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(216, 66)
+layout_mode = 2
+theme_override_font_sizes/font_size = 26
+text = "NEW_GAME"
+
+[node name="SecondaryRow" type="HBoxContainer" parent="UI/Root/Left/Buttons"]
+layout_mode = 2
+theme_override_constants/separation = 12
+
+[node name="SettingsButton" type="Button" parent="UI/Root/Left/Buttons/SecondaryRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+text = "SETTINGS"
+
+[node name="QuitButton" type="Button" parent="UI/Root/Left/Buttons/SecondaryRow"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(140, 46)
+layout_mode = 2
+theme_override_font_sizes/font_size = 19
+text = "QUIT"
+
+[node name="Spacer2" type="Control" parent="UI/Root/Left"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 1.0
+mouse_filter = 2

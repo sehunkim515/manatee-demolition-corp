@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "back_barrel"
+display_name = "COSTUME_BACK_BARREL"
+icon = ""
+slot = 1
+model = "res://assets/models/items/survival/barrel.glb"
+offset = Vector3(0, 0.07, 0)
+rotation_deg = Vector3(90, 0, 0)
+scale = Vector3(1.6, 1.6, 1.6)
+source = 0
+price = 200
+endless_time = 300

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="Costume" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/costume.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+id = "back_seaweed"
+display_name = "COSTUME_BACK_SEAWEED"
+icon = "seaweed"
+slot = 1
+model = "res://assets/models/items/seaweed.glb"
+rotation_deg = Vector3(70, 0, 0)
+scale = Vector3(0.8, 0.8, 0.8)
+vertex_colours = true
+sway = true
+source = 0
+price = 150

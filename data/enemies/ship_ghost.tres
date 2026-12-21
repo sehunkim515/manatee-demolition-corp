@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/models/enemies/ship_ghost.glb" id="2"]
+
+[ext_resource type="Script" path="res://scripts/enemies/temp_boss.gd" id="tb"]
+[ext_resource type="Resource" path="res://data/enemies/pirate_deckhand.tres" id="sm"]
+
+[resource]
+script = ExtResource("1")
+model = ExtResource("2")
+display_name = "ENEMY_SHIP_GHOST"
+region = 2
+behavior = 6
+boss_script = ExtResource("tb")
+music = "pirate_boss_01"
+hp = 600.0
+speed = 2.35
+contact_damage = 32
+radius = 1.4
+swim_height = 0.0
+knockback_resist = 1.0
+bob = 0.09
+sink_on_death = true
+pearls = 18
+pearl_value = 5
+pop_size = 3.4
+charge_range = 10.5
+windup_time = 1.15
+dash_speed = 9.0
+dash_time = 1.0
+rest_time = 1.3
+ram_every = 5.0
+bite_radius = 3.6
+boss_patterns = PackedStringArray("ram", "cannon", "summon", "wave", "strike")
+pattern_damage = 20
+close_slam = true
+summon_type = ExtResource("sm")
+summon_count = 6
+summon_ring = 7.0

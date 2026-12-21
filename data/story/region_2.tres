@@ -1,0 +1,213 @@
+[gd_resource type="Resource" script_class="Region" format=3]
+
+[ext_resource type="Script" path="res://scripts/meta/region.gd" id="1_g1wvs"]
+[ext_resource type="Script" path="res://scripts/meta/stage.gd" id="2_fqll0"]
+[ext_resource type="Script" path="res://scripts/meta/hard_mode.gd" id="3_hard"]
+[ext_resource type="Script" path="res://scripts/hazards/hazard_spec.gd" id="4_hspec"]
+[ext_resource type="Script" path="res://scripts/hazards/cannonball_hazard.gd" id="5_cball"]
+[ext_resource type="Resource" path="res://data/enemies/trop_clownfish.tres" id="6_tclown"]
+[ext_resource type="Resource" path="res://data/enemies/pirate_deckhand.tres" id="7_deck"]
+[ext_resource type="Resource" path="res://data/enemies/pirate_dasher.tres" id="8_dash"]
+[ext_resource type="Resource" path="res://data/enemies/pirate_tricorne.tres" id="9_tri"]
+[ext_resource type="Resource" path="res://data/enemies/trop_pufferfish.tres" id="10_tpuf"]
+[ext_resource type="Resource" path="res://data/enemies/trop_crab.tres" id="11_tcrab"]
+[ext_resource type="Resource" path="res://data/enemies/ship_small.tres" id="12_ssmall"]
+[ext_resource type="Resource" path="res://data/enemies/ship_pirate_medium.tres" id="13_smed"]
+[ext_resource type="Resource" path="res://data/enemies/ship_pirate_large.tres" id="14_slrg"]
+[ext_resource type="Resource" path="res://data/enemies/ship_ghost.tres" id="15_sghost"]
+[ext_resource type="Script" path="res://scripts/enemies/enemy_type.gd" id="16_et"]
+
+[sub_resource type="Resource" id="Resource_r2s1"]
+script = ExtResource("2_fqll0")
+id = "2-1"
+recipes = PackedStringArray("bomb_duck", "sticky_bomb", "foam_ball", "quack_cannon", "manatee_broadside", "lighthouse_turret", "bottle_bomber", "battery_railgun", "bowling_slingshot", "duck_hat", "tesla_orbit", "whirl_ball")
+intro_card = "STAGE_CARD_2_1"
+intro_icon = "plunger"
+length = 480.0
+timeline = {
+"blue_from": 45.0,
+"crab_from": 120.0,
+"eel_from": 285.0,
+"jelly_from": 99999.0,
+"manta_from": 99999.0,
+"mid_boss_order": ["shark", "blue_marlin"],
+"mid_boss_times": [195.0, 390.0],
+"octopus_at": 99999.0,
+"opening_ramp": 120.0,
+"opening_swarm": 0.3,
+"puffer_from": 150.0,
+"whale_at": 99999.0,
+"wave_first": 60.0
+}
+score_a = 13600
+score_b = 17700
+mission = 9
+mission_value = 1.0
+rewards = {
+"star2": {
+"seaweed": 20
+},
+"star3": {
+"seaweed": 40
+}
+}
+
+[sub_resource type="Resource" id="Resource_r2s2"]
+script = ExtResource("2_fqll0")
+id = "2-2"
+recipes = PackedStringArray("plunger_grapple", "compass_hook", "fishing_plunger", "flail_ball", "bottle_bomber", "whirl_ball", "sticky_bomb", "bomb_duck", "lighthouse_turret", "tesla_orbit", "strike_pins")
+length = 540.0
+timeline = {
+"blue_from": 30.0,
+"crab_from": 195.0,
+"eel_from": 60.0,
+"jelly_from": 99999.0,
+"mackerel_from": 480.0,
+"manta_from": 345.0,
+"mid_boss_order": ["shark", "blue_marlin", "anglerfish"],
+"mid_boss_times": [120.0, 270.0, 420.0],
+"octopus_at": 99999.0,
+"opening_ramp": 120.0,
+"opening_swarm": 0.3,
+"puffer_from": 480.0,
+"whale_at": 99999.0,
+"wave_first": 60.0
+}
+score_a = 16100
+score_b = 20900
+mission = 10
+mission_value = 10.0
+rewards = {
+"star2": {
+"seaweed": 20
+},
+"star3": {
+"seaweed": 50
+}
+}
+
+[sub_resource type="Resource" id="Resource_r2s3"]
+script = ExtResource("2_fqll0")
+id = "2-3"
+recipes = PackedStringArray("golden_sniper", "battery_railgun", "compass_hook", "manatee_broadside", "bowling_slingshot", "strike_pins", "quack_cannon", "foam_ball", "plunger_grapple", "lighthouse_turret", "tesla_orbit", "bomb_duck")
+length = 660.0
+timeline = {
+"blue_from": 40.0,
+"crab_from": 240.0,
+"eel_from": 90.0,
+"jelly_from": 99999.0,
+"manta_from": 405.0,
+"mid_boss_order": ["shark", "blue_marlin", "anglerfish"],
+"mid_boss_times": [180.0, 300.0, 360.0],
+"octopus_at": 99999.0,
+"opening_ramp": 120.0,
+"opening_swarm": 0.3,
+"puffer_from": 150.0,
+"whale_at": 99999.0,
+"wave_first": 60.0
+}
+boss_stage = true
+boss_hp = 3.1
+boss_at = 480.0
+score_a = 18200
+score_b = 23700
+mission = 0
+mission_value = 0.0
+rewards = {
+"star2": {
+"seaweed": 40
+},
+"star3": {
+"costume": "",
+"seaweed": 100
+}
+}
+
+[sub_resource type="Resource" id="Haz_Cannon"]
+script = ExtResource("4_hspec")
+hazard = ExtResource("5_cball")
+first = 20.0
+every = 24.0
+every_late = 16.0
+values = {
+"count": 3,
+"damage": 14
+}
+
+[sub_resource type="Resource" id="Hard_2"]
+script = ExtResource("3_hard")
+display_name = "REGION_PIRATE_HARD"
+playlist = "pirate_hard"
+enemy_hp = 1.3
+game = {
+"opening_ramp": 0.0,
+"wave_first": 15.0
+}
+floor = {
+"caustic_color": Color(0.42, 0.85, 0.78, 1),
+"caustic_strength": 0.16,
+"sand_dark": Color(0.08, 0.24, 0.26, 1),
+"sand_light": Color(0.16, 0.42, 0.42, 1),
+"sand_mid": Color(0.11, 0.33, 0.34, 1)
+}
+environment = {
+"ambient_light_color": Color(0.42, 0.72, 0.65, 1),
+"ambient_light_energy": 0.45,
+"background_color": Color(0.03, 0.09, 0.12, 1),
+"fog_light_color": Color(0.06, 0.16, 0.19, 1)
+}
+sun = {
+"light_color": Color(0.75, 0.9, 0.85, 1),
+"light_energy": 0.5
+}
+player_light = {
+"light_color": Color(1, 0.85, 0.55, 1),
+"light_energy": 2.6,
+"omni_attenuation": 1.2,
+"omni_range": 10.5
+}
+lightning_every = 28.0
+hazards = [SubResource("Haz_Cannon")]
+
+[resource]
+script = ExtResource("1_g1wvs")
+big_targets = true
+big_target_set = "towers"
+id = 2
+display_name = "REGION_PIRATE"
+playlist = "pirate"
+enemies = {
+"clownfish": ExtResource("6_tclown"),
+"blue_marlin": ExtResource("13_smed"),
+"crab": ExtResource("11_tcrab"),
+"anglerfish": ExtResource("14_slrg"),
+"eel": ExtResource("9_tri"),
+"fish_blue": ExtResource("8_dash"),
+"fish_brown": ExtResource("7_deck"),
+"manta_ray": ExtResource("9_tri"),
+"giant_octopus": ExtResource("15_sghost"),
+"pufferfish": ExtResource("10_tpuf"),
+"mackerel": ExtResource("10_tpuf"),
+"shark": ExtResource("12_ssmall")
+}
+arena = {
+"theme": "pirate",
+"world_seed": 8
+}
+floor = {
+"caustic_color": Color(0.65, 0.98, 0.94, 1),
+"caustic_strength": 0.26,
+"sand_dark": Color(0.11, 0.42, 0.44, 1),
+"sand_light": Color(0.22, 0.66, 0.64, 1),
+"sand_mid": Color(0.16, 0.54, 0.53, 1)
+}
+environment = {
+"background_color": Color(0.1, 0.4, 0.42, 1),
+"fog_light_color": Color(0.32, 0.62, 0.62, 1)
+}
+enemy_pool = Array[ExtResource("16_et")]([ExtResource("6_tclown"), ExtResource("7_deck"), ExtResource("8_dash"), ExtResource("9_tri"), ExtResource("10_tpuf"), ExtResource("11_tcrab")])
+mid_bosses = Array[ExtResource("16_et")]([ExtResource("12_ssmall"), ExtResource("13_smed"), ExtResource("14_slrg")])
+boss = "giant_octopus"
+key_item = "key_pirate"
+stages = Array[ExtResource("2_fqll0")]([SubResource("Resource_r2s1"), SubResource("Resource_r2s2"), SubResource("Resource_r2s3")])
+hard = SubResource("Hard_2")
